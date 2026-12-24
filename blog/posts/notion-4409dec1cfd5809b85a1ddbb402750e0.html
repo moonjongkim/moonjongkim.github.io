@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>ㅇㅇ · Penbell Tech Note</title>
+  <script>
+    (function () {
+      var saved = localStorage.getItem("penbell-tech-note-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      var sidebar = localStorage.getItem("penbell-tech-note-sidebar");
+      document.documentElement.setAttribute("data-sidebar", sidebar === "closed" ? "closed" : "open");
+    })();
+  </script>
+  <link rel="stylesheet" href="../../assets/css/site.css?v=20261224b" />
+</head>
+<body data-root="../../">
+  <div class="app-frame">
+    <aside class="app-side" id="app-side">
+      <div class="side-top">
+        <a class="side-brand" href="../../index.html">
+          <strong>Penbell Tech Note</strong>
+          <span>기술 기록과 프로토타입</span>
+        </a>
+        <button class="sidebar-toggle" type="button" data-sidebar-toggle="close" aria-controls="app-side">접기</button>
+      </div>
+      <label class="side-search">
+        <span>검색</span>
+        <input id="blog-search" type="search" placeholder="페이지, 문서 내용 검색" autocomplete="off" />
+      </label>
+      <nav id="page-tree" aria-label="페이지 목록"></nav>
+    </aside>
+
+    <div class="app-main">
+      <button class="sidebar-reopen" type="button" data-sidebar-toggle="open" aria-controls="app-side" hidden>메뉴 열기</button>
+      <header class="site-header">
+        <div class="wrap">
+          <a class="brand" href="../../index.html">
+            <strong>Penbell Tech Note</strong>
+            <span>기술 기록과 프로토타입</span>
+          </a>
+          <div class="header-actions">
+            <nav>
+              <a href="../../index.html">홈</a>
+              <a href="../index.html" aria-current="page">블로그</a>
+              <a href="../../poc/index.html">POC</a>
+            </nav>
+            <button class="theme-toggle" type="button" data-theme-toggle>다크 모드</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="wrap blog-main">
+        <article class="post">
+          <span class="badge">Notion</span>
+          <p class="meta">2026-12-24 · 노트</p>
+          <h1>ㅇㅇ</h1>
+          <p>ㅇㅇㅇ</p>
+        </article>
+      </main>
+
+      <footer class="site-footer">
+        <p class="footer-motto">우주만큼 바다만큼 모래만큼</p>
+      </footer>
+    </div>
+  </div>
+  <script src="../../assets/js/site.js?v=20261224b"></script>
+  <script src="../../assets/js/catalog.js?v=20261224b"></script>
+  <script src="../../assets/js/blog-nav.js?v=20261224b"></script>
+</body>
+</html>

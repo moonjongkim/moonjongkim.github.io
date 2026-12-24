@@ -211,7 +211,7 @@ export function postHtml(post) {
       document.documentElement.setAttribute("data-sidebar", sidebar === "closed" ? "closed" : "open");
     })();
   </script>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=20261224a" />
+  <link rel="stylesheet" href="../../assets/css/site.css?v=20261224b" />
 </head>
 <body data-root="../../">
   <div class="app-frame">
@@ -263,9 +263,9 @@ export function postHtml(post) {
       </footer>
     </div>
   </div>
-  <script src="../../assets/js/site.js?v=20261224a"></script>
-  <script src="../../assets/js/catalog.js?v=20261224a"></script>
-  <script src="../../assets/js/blog-nav.js?v=20261224a"></script>
+  <script src="../../assets/js/site.js?v=20261224b"></script>
+  <script src="../../assets/js/catalog.js?v=20261224b"></script>
+  <script src="../../assets/js/blog-nav.js?v=20261224b"></script>
 </body>
 </html>
 `;
@@ -318,6 +318,22 @@ async function collectChildPages(pageId, config) {
   return pages;
 }
 
+async function searchAccessible() {
+  const items = [];
+  let cursor = "";
+  do {
+    const body = { page_size: 100 };
+    if (cursor) body.start_cursor = cursor;
+    const data = await notion("/search", {
+      method: "POST",
+      body: JSON.stringify(body),
+    });
+    items.push(...(data.results || []));
+    cursor = data.has_more ? data.next_cursor : "";
+  } while (cursor);
+  return items;
+}
+
 async function loadSourcePages(pageId, databaseId, config) {
   const ids = [...new Set([databaseId, pageId].filter(Boolean))];
   for (const id of ids) {
@@ -326,6 +342,20 @@ async function loadSourcePages(pageId, databaseId, config) {
     const page = await notionOrNull(`/pages/${id}`);
     if (page) return collectChildPages(id, config);
   }
+
+  const accessible = await searchAccessible();
+  const databases = accessible.filter((item) => item.object === "database");
+  if (databases.length) {
+    const pages = [];
+    for (const database of databases) {
+      pages.push(...(await collectDatabasePages(database.id, config)));
+    }
+    return pages;
+  }
+
+  const pages = accessible.filter((item) => item.object === "page");
+  if (pages.length) return pages;
+
   throw new Error(
     "노션 통합 penbell이 이 페이지를 볼 수 없습니다. 노션에서 해당 페이지를 열고 연결 메뉴로 penbell 통합을 추가한 뒤 다시 실행하세요."
   );
@@ -352,7 +382,10 @@ async function sync() {
   for (const page of sourcePages) {
     const id = notionId(page.id);
     const title = pageTitle(page);
-    const category = propValue(page.properties, config.categoryProperty) || "노트";
+    const category =
+      propValue(page.properties, config.categoryProperty) ||
+      propValue(page.properties, "태그") ||
+      "노트";
     const excerpt = propValue(page.properties, config.excerptProperty);
     const date = (propValue(page.properties, "날짜") || page.last_edited_time || "").slice(0, 10);
     const blocks = await listChildren(page.id);
