@@ -211,7 +211,7 @@ export function postHtml(post) {
       document.documentElement.setAttribute("data-sidebar", sidebar === "closed" ? "closed" : "open");
     })();
   </script>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=20261224c" />
+  <link rel="stylesheet" href="../../assets/css/site.css?v=20261224d" />
 </head>
 <body data-root="../../">
   <div class="app-frame">
@@ -263,9 +263,9 @@ export function postHtml(post) {
       </footer>
     </div>
   </div>
-  <script src="../../assets/js/site.js?v=20261224c"></script>
-  <script src="../../assets/js/catalog.js?v=20261224c"></script>
-  <script src="../../assets/js/blog-nav.js?v=20261224c"></script>
+  <script src="../../assets/js/site.js?v=20261224d"></script>
+  <script src="../../assets/js/catalog.js?v=20261224d"></script>
+  <script src="../../assets/js/blog-nav.js?v=20261224d"></script>
 </body>
 </html>
 `;
