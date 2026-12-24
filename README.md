@@ -13,6 +13,7 @@ GitHub Pages로 운영하는 기술 블로그와 팀 POC 공간입니다.
 | `index.html` | 홈. 왼쪽 사이드바와 최근 글·POC를 보여 줍니다. |
 | `blog/` | 기술 블로그 목록과 글 |
 | `poc/` | 팀원에게 공유하는 프로토타입 |
+| `assignments/` | Mattermost `(과제) 신규 과제 검토` 채널을 과제별로 정리한 페이지 |
 | `assets/` | 공통 스타일과 스크립트 |
 
 ## 노션에서 글 작성
@@ -40,6 +41,17 @@ GitHub Pages로 운영하는 기술 블로그와 팀 POC 공간입니다.
 2. `data/static-catalog.json`에 제목, 카테고리, 키워드, 본문 요약, 경로를 추가합니다.
 3. `node scripts/sync-notion.mjs`를 실행하거나 `assets/js/catalog.js`를 직접 갱신합니다.
 4. `main`에 푸시하면 GitHub Pages가 자동 배포합니다.
+
+## Mattermost 과제 논의 정리
+
+`(과제) 신규 과제 검토` 채널 글은 Mattermost API v4로 가져옵니다. 기준 문서는 https://docs.mattermost.com/api 입니다.
+
+- `GET /api/v4/channels/{channel_id}/posts`
+- `GET /api/v4/posts/{post_id}/thread`
+- `POST /api/v4/users/ids`
+- `POST /api/v4/teams/{team_id}/channels/search`
+
+GitHub Actions 시크릿 `MATTERMOST_TOKEN`에 봇 토큰을 넣으면 약 10분마다 `assignments/` 페이지를 갱신합니다.
 
 ## POC 추가
 

@@ -211,7 +211,7 @@ export function postHtml(post) {
       document.documentElement.setAttribute("data-sidebar", sidebar === "closed" ? "closed" : "open");
     })();
   </script>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=20261224b" />
+  <link rel="stylesheet" href="../../assets/css/site.css?v=20261224c" />
 </head>
 <body data-root="../../">
   <div class="app-frame">
@@ -242,6 +242,7 @@ export function postHtml(post) {
             <nav>
               <a href="../../index.html">홈</a>
               <a href="../index.html" aria-current="page">블로그</a>
+              <a href="../../assignments/index.html">과제</a>
               <a href="../../poc/index.html">POC</a>
             </nav>
             <button class="theme-toggle" type="button" data-theme-toggle>다크 모드</button>
@@ -263,9 +264,10 @@ export function postHtml(post) {
       </footer>
     </div>
   </div>
-  <script src="../../assets/js/site.js?v=20261224b"></script>
-  <script src="../../assets/js/catalog.js?v=20261224b"></script>
-  <script src="../../assets/js/blog-nav.js?v=20261224b"></script>
+  <script src="../../assets/js/site.js?v=20261224c"></script>
+  <script src="../../assets/js/catalog.js?v=20261224c"></script>
+  <script src="../../assets/js/assignments-data.js?v=20261224c"></script>
+  <script src="../../assets/js/blog-nav.js?v=20261224c"></script>
 </body>
 </html>
 `;

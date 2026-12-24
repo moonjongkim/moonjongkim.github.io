@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>2026 NIPA AI Agent 융합확산 · Penbell Tech Note</title>
+  <script>
+    (function () {
+      var saved = localStorage.getItem("penbell-tech-note-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      var sidebar = localStorage.getItem("penbell-tech-note-sidebar");
+      document.documentElement.setAttribute("data-sidebar", sidebar === "closed" ? "closed" : "open");
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261224c" />
+</head>
+<body data-root="../">
+  <div class="app-frame">
+    <aside class="app-side" id="app-side">
+      <div class="side-top">
+        <a class="side-brand" href="../index.html">
+          <strong>Penbell Tech Note</strong>
+          <span>기술 기록과 프로토타입</span>
+        </a>
+        <button class="sidebar-toggle" type="button" data-sidebar-toggle="close" aria-controls="app-side">접기</button>
+      </div>
+      <label class="side-search">
+        <span>검색</span>
+        <input id="blog-search" type="search" placeholder="페이지, 문서 내용 검색" autocomplete="off" />
+      </label>
+      <nav id="page-tree" aria-label="페이지 목록"></nav>
+    </aside>
+    <div class="app-main">
+      <button class="sidebar-reopen" type="button" data-sidebar-toggle="open" aria-controls="app-side" hidden>메뉴 열기</button>
+      <header class="site-header">
+        <div class="wrap">
+          <a class="brand" href="../index.html">
+            <strong>Penbell Tech Note</strong>
+            <span>기술 기록과 프로토타입</span>
+          </a>
+          <div class="header-actions">
+            <nav>
+              <a href="../index.html">홈</a>
+              <a href="../blog/index.html">블로그</a>
+              <a href="../assignments/index.html" aria-current="page">과제</a>
+              <a href="../poc/index.html">POC</a>
+            </nav>
+            <button class="theme-toggle" type="button" data-theme-toggle>다크 모드</button>
+          </div>
+        </div>
+      </header>
+      <main class="wrap blog-main">
+      <article class="post">
+        <span class="badge">과제</span>
+        <p class="meta">2026-04-20 ~ 2026-12-09 · 희승, 호중, 노상록, 문종, 찬형</p>
+        <h1>2026 NIPA AI Agent 융합확산</h1>
+        <h2>논의 요약</h2>
+        <ul><li>시간 많이 필요할까요? 12.2(수)까지 NIPA 보고서 제출이라서요..</li><li>이동시간 왕복 2시간 30분? 미팅 1시간 정도</li><li>[:sheets: NIPA 바우처사업 준비 &gt; AiWACS 솔루센 세부 설명서](https://docs.google.com/spreadsheets/d/1Pfx6cCapRN5hO-Jo20nmDtaV6hKR60QV2jKQCW3aa88/edit?gid=353286318#gid=353286318&amp;range=B1) - 모든 제품 라인업 -&gt; `AiWACS` AIOps 솔루션 하위 기능으로 기입 - *LLM 파인튜닝* 같은 없는 내용은 추가 안 함, 최대한 실재하는 내용으로만 - 기능상 LLM 사용은 있으나, 이에 대한 *품질 테스트 결과서* 등은 없음 - ***주황색 글씨***는 제거가 나을지 판단 보류 - 2p 첨부에 구조도? 등 추가하면 좋을듯, 브로셔나 소개서 더 찾아봐야</li><li>방금 주신 한글파일로 저희가 수정해나가면 될 것 같습니다. 첨부파일에 넣을 구조도 같은건 제품설명세미나 가서 한성경과장한테 따로 요청해볼게요. 안되면 기존에 받은 UI화면같은걸로 대체해도 될 것 같습니다.</li><li>2025년 AI바우처 지원사업(AI반도체 분과) 공모 https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000104808 를 잠깐 봤는데 바우처 사업 자체도 좀 봐둬야겠네요 ㄷㄷ</li><li>(국산) Ai반도체 호환 솔루션은 그렇지 않은 것 대비 0.3 억 더 받았네요</li></ul>
+        <h2>공유된 링크</h2><ul><li><a href="https://www.nipa.kr/home/2-2/16728">https://www.nipa.kr/home/2-2/16728</a></li><li><a href="https://docs.google.com/spreadsheets/d/1u403Eq9_CShMeP84ss6VzYNW9OneYQVG/edit?pli=1&amp;gid=420162710#gid=420162710">https://docs.google.com/spreadsheets/d/1u403Eq9_CShMeP84ss6VzYNW9OneYQVG/edit?pli=1&amp;gid=420162710#gid=420162710</a></li><li><a href="https://www.nipa.kr/home/2-2/16750">https://www.nipa.kr/home/2-2/16750</a></li><li><a href="https://www.iitp.kr/web/lay1/program/S1T44C51/iris/view.do?id=DSP2026006&amp;sort=latest&amp;cpage=1&amp;rows=10">https://www.iitp.kr/web/lay1/program/S1T44C51/iris/view.do?id=DSP2026006&amp;sort=latest&amp;cpage=1&amp;rows=10</a></li><li><a href="https://www.nipa.kr/home/2-1/16833">https://www.nipa.kr/home/2-1/16833</a></li><li><a href="https://blog.naver.com/PostView.naver?blogId=dealsite&amp;logNo=224347645955&amp;redirect=Dlog">https://blog.naver.com/PostView.naver?blogId=dealsite&amp;logNo=224347645955&amp;redirect=Dlog</a></li><li><a href="https://docs.google.com/spreadsheets/d/1u403Eq9_CShMeP84ss6VzYNW9OneYQVG/edit?pli=1&amp;gid=1206212424#gid=1206212424">https://docs.google.com/spreadsheets/d/1u403Eq9_CShMeP84ss6VzYNW9OneYQVG/edit?pli=1&amp;gid=1206212424#gid=1206212424</a></li><li><a href="https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=023937&amp;bsnsYyDetail=2026&amp;sorgnBsnsCd=S051642&amp;bsnsAncmSn=1&amp;chngRcveDeFro=2026/09/16&amp;chngRcveDeTo=2026/09/30">https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=023937&amp;bsnsYyDetail=2026&amp;sorgnBsnsCd=S051642&amp;bsnsAncmSn=1&amp;chngRcveDeFro=2026/09/16&amp;chngRcveDeTo=2026/09/30</a></li></ul>
+        <h2>대화 기록</h2>
+        <div class="thread-list"><article class="thread-item">
+        <div class="meta">2026-04-20 · 희승</div>
+        <p>@sangrok 이사님, 오늘 NIPA에서 아래 과제가 공고되었는데 을지대랑 같이 할 수 있을 것 같습니다. 컨소시엄 요건은 맞습니다. 내용 정리해서 구글시트에 기재하겠습니다.<br />https://www.nipa.kr/home/2-2/16728</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-18 · 희승</div>
+        <p>https://docs.google.com/spreadsheets/d/1u403Eq9_CShMeP84ss6VzYNW9OneYQVG/edit?pli=1&amp;gid=420162710#gid=420162710<br /> NIPA 과제 IDC지원 사업과제랑 IITP 과제 기획이원 공모가 되어 전달드립니다. 융합실 제안 시트에도 업데이트 했습니다. <br />&lt;NIPA&gt; <br />1. 2026년 소형 데이터센터 기반 AI산업 성장 지원 사업  공고 (AI쪽은 아니지만 IDC관련 사업, 시스원 제안 가능) <br />2. 링크: https://www.nipa.kr/home/2-2/16750<br />3. 제출일: ~6/16<br /><br />&lt;IITP&gt;<br />1. 2026년 정보통신방송연구개발사업 과제기획위원 공모<br />2. 링크: https://www.iitp.kr/web/lay1/program/S1T44C51/iris/view.do?id=DSP2026006&amp;sort=latest&amp;cpage=1&amp;rows=10<br />3. 제출: ~7/10</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-05 · 희승</div>
+        <p>@all 어제 파인브이티에서 얘기했던 에이쓰리라는 업체인데요, 보니까 이번 NIPA AI-Agent 융합확산사업 주관기관입니다. 17일 착수보고회때 발표가 예정되어 있네요. 과제명도 조선관련 내용입니다. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-05 · 희승</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-05 · 호중</div>
+        <p>오옷?</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-08 · 노상록</div>
+        <p>성창사(LG전자)가 보내준 KEIT 수요조사는 성창사/LG전자를 통해서 우리가 가능한 내용을 미리 넣어서 사전기획은 의미가 있어 보입니다. <br />전자쪽에 온디바이스 형인데, 우리 NPU기반 컨셉으로 검토가 가능할까요? </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-08 · 노상록</div>
+        <p>LG전자가 관심있어 하는 4개 중에서 '탄소중립'도 있는데요. <br />우리가 했던 탄소발자국과 비슷해 보이는데요 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-06-08 · 호중 · 답글</div>
+        <p>NPU + Agent (Physical AI) 일텐데, 이쪽 도메인 성격을 잘 모르겠네요..</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-06-10 · 문종 · 답글</div>
+        <p>성창사 김용환 소장님과 통화했는데 LG쪽에 기술수요조사 1차는 먼저 제출했다고 합니다. 이후에 LG에서 리뷰내용 보내면 내용 수정/추가해서 기술수요조사 최종 제출하는건데, 시스원 의견 보내주시면 성창사에서 취합해서 보내겠다고 합니다</p>
+        <p class="muted">첨부: 기계장비산업기술개발사업(제조기반생산시스템)_성창사(김용환) 260610.hwp</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-06-11 · 문종 · 답글</div>
+        <p>기술 수요 조사 내용 추가했습니다. 기존의 신규 분야에 대해 독자적으로 수요 조사할 부분은 보이지 않고, 금번 제안했던 암묵지 과제 내용을 바탕으로 성창사에서 작성한 내용에 AI Agent 개념을 추가해서 관리할 수 있는 포인트로 작성해 보았습니다. 내용 및 기술적으로 검토해보시고 성창사 작성내용에 저희쪽 컨셉을 더해서 보내는 방향이 괜찮을지 의견 부탁드립니다</p>
+        <p class="muted">첨부: 기계장비산업기술개발사업(제조기반생산시스템)_성창사(김용환) 260610@시스원추가.hwp</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-06-12 · 문종 · 답글</div>
+        <p>@sangrok 여기에 수요조사 작성한 내용 올려놓았습니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-02 · 찬형</div>
+        <p>NIPA 2026년「협업지능 피지컬AI 기반 SW플랫폼 연구개발 생태계 조성」사업 공고<br />접수기간 2026-07-17 ~28<br />https://www.nipa.kr/home/2-1/16833<br /><br />---<br /><br />저희가 들어갈만한건 안보이긴하지만 일단 공유드립니다 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-16 · 노상록</div>
+        <p>내년 NIPA팀에서 300억예산에 4개 컨소 뽑는 과제를 기획하고 있다고 하네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-20 · 노상록</div>
+        <p>NIPA 신규과제는 이런 컨소구성이 필요할 듯 하네요 <br />https://blog.naver.com/PostView.naver?blogId=dealsite&amp;logNo=224347645955&amp;redirect=Dlog</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-20 · 호중</div>
+        <p>네네 아침에 구두로 말씀 드린것도 이런 컨셉입니다..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-20 · 노상록</div>
+        <p>네 그래서 이렇게들 움직이나봅니다 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-20 · 호중</div>
+        <p>퓨리오사만 노났..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-20 · 호중</div>
+        <p>그래서 오히려 역으로 경량 독파모 모델 + 엣지 NPU도 시나리오 그려볼만 할 것 같습니다..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-20 · 노상록</div>
+        <p>그러네요<br />내년에 퓨리오사, 리벨리온에 각각 250억원 씩 과제 예산 만들어 준다고도 들었는데요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-20 · 노상록</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: 27년도 문체부 과제 기획방향.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-29 · 희승</div>
+        <p>바우처사업은 과제준비 시트에 별토 탭에 정리하고 있습니다. NIPA이외 전담기관도 추가 업데이트 예정입니다 <br /> &gt; https://docs.google.com/spreadsheets/d/1u403Eq9_CShMeP84ss6VzYNW9OneYQVG/edit?pli=1&amp;gid=1206212424#gid=1206212424<br /> &gt; 전담기관, 과제 수, 지원 규모, 공급기업 요건 등.. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-02 · 찬형</div>
+        <p>[NIPA] 「AX실증밸리조성(R&amp;D)」 (내역3)[품목]AI 기반 에너지 운영 최적화 및 안전관리<br />https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=023937&amp;bsnsYyDetail=2026&amp;sorgnBsnsCd=S051642&amp;bsnsAncmSn=1&amp;chngRcveDeFro=2026/09/16&amp;chngRcveDeTo=2026/09/30<br /><br />과제가 계속 뜨네요 <br />광주가 타겟이네요 </p>
+        <p class="muted">첨부: image.png, image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-07 · 노상록</div>
+        <p>27년도 NIPA 신규 AI에이전트 수요조사인데요. <br />별도로 요청이 왔습니다 </p>
+        <p class="muted">첨부: AI 에이전트 기업 설문조사지_배포용_노상록.docx</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-07 · 노상록</div>
+        <p>초안 작성해봤습니다 </p>
+        <p class="muted">첨부: AI 에이전트 기업 설문조사지_배포용_노상록@v0.1.docx</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-07 · 노상록</div>
+        <p>초안이라기보다는 그냥 설문조사이긴 하네요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-07 · 호중</div>
+        <p>네 설문조사라서.. 큰 이슈는 없어보이네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-07 · 노상록</div>
+        <p>네, 그러면 대략 제출하겠습니다 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-07 · 노상록</div>
+        <p>시스원이 멀티AI에이전트 기업이고, 관심 무쟈게 많다 정도 의견 들어가는 것으로 보면 되겠네요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-07 · 희승</div>
+        <p>일단 keit 2개 과제 모두 '수요기관=참여기관' 입니다. 메일로 서류작성이랑 iris회원가입 등 요청은 했는데 8일까지 불가능하다면 가점증빙이 있는 기관들 제외하고는 수요확약서로만 등록을 해야 할 것 같습니다. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-26 · 호중</div>
+        <p>시간 많이 필요할까요? 12.2(수)까지 NIPA 보고서 제출이라서요..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-26 · 노상록</div>
+        <p>이동 시간이 있어서 4시간 정도 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-26 · 노상록</div>
+        <p>이동시간 왕복 2시간 30분? <br />미팅 1시간 정도 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-26 · 호중</div>
+        <p>12.2(수) 오후가 좋을 것 같습니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-26 · 노상록</div>
+        <p>네 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-08 · 찬형</div>
+        <p>[:sheets: NIPA 바우처사업 준비 &gt; AiWACS 솔루센 세부 설명서](https://docs.google.com/spreadsheets/d/1Pfx6cCapRN5hO-Jo20nmDtaV6hKR60QV2jKQCW3aa88/edit?gid=353286318#gid=353286318&amp;range=B1)<br /><br />- 모든 제품 라인업 -&gt; `AiWACS` AIOps 솔루션 하위 기능으로 기입 <br />- *LLM 파인튜닝* 같은 없는 내용은 추가 안 함, 최대한 실재하는 내용으로만 <br />  - 기능상 LLM 사용은 있으나, 이에 대한 *품질 테스트 결과서* 등은 없음<br />- ***주황색 글씨***는 제거가 나을지 판단 보류 <br />- 2p 첨부에 구조도? 등 추가하면 좋을듯, 브로셔나 소개서 더 찾아봐야</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-08 · 찬형 · 답글</div>
+        <p>요런식으로 작성되겠네요 </p>
+        <p class="muted">첨부: [별첨2] AI솔루션 세부 설명자료_AiWACS_시스원.hwp</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-08 · 희승 · 답글</div>
+        <p>방금 주신 한글파일로 저희가 수정해나가면 될 것 같습니다. 첨부파일에 넣을 구조도 같은건 제품설명세미나 가서 한성경과장한테 따로 요청해볼게요. 안되면 기존에 받은 UI화면같은걸로 대체해도 될 것 같습니다. </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-09 · 찬형 · 답글</div>
+        <p>2025년 AI바우처 지원사업(AI반도체 분과) 공모<br /><br />https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000104808<br /><br />를 잠깐 봤는데 바우처 사업 자체도 좀 봐둬야겠네요 ㄷㄷ </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-09 · 찬형 · 답글</div>
+        <p>(국산) Ai반도체 호환 솔루션은 그렇지 않은 것 대비 0.3 억 더 받았네요 </p>
+        
+      </article></div>
+      </article>
+    </main>
+      <footer class="site-footer">
+        <p class="footer-motto">우주만큼 바다만큼 모래만큼</p>
+      </footer>
+    </div>
+  </div>
+  <script src="../assets/js/site.js?v=20261224c"></script>
+  <script src="../assets/js/catalog.js?v=20261224c"></script>
+  <script src="../assets/js/assignments-data.js?v=20261224c"></script>
+  <script src="../assets/js/blog-nav.js?v=20261224c"></script>
+</body>
+</html>

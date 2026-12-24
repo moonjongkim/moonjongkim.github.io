@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>공통 검토·기타 논의 · Penbell Tech Note</title>
+  <script>
+    (function () {
+      var saved = localStorage.getItem("penbell-tech-note-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      var sidebar = localStorage.getItem("penbell-tech-note-sidebar");
+      document.documentElement.setAttribute("data-sidebar", sidebar === "closed" ? "closed" : "open");
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261224c" />
+</head>
+<body data-root="../">
+  <div class="app-frame">
+    <aside class="app-side" id="app-side">
+      <div class="side-top">
+        <a class="side-brand" href="../index.html">
+          <strong>Penbell Tech Note</strong>
+          <span>기술 기록과 프로토타입</span>
+        </a>
+        <button class="sidebar-toggle" type="button" data-sidebar-toggle="close" aria-controls="app-side">접기</button>
+      </div>
+      <label class="side-search">
+        <span>검색</span>
+        <input id="blog-search" type="search" placeholder="페이지, 문서 내용 검색" autocomplete="off" />
+      </label>
+      <nav id="page-tree" aria-label="페이지 목록"></nav>
+    </aside>
+    <div class="app-main">
+      <button class="sidebar-reopen" type="button" data-sidebar-toggle="open" aria-controls="app-side" hidden>메뉴 열기</button>
+      <header class="site-header">
+        <div class="wrap">
+          <a class="brand" href="../index.html">
+            <strong>Penbell Tech Note</strong>
+            <span>기술 기록과 프로토타입</span>
+          </a>
+          <div class="header-actions">
+            <nav>
+              <a href="../index.html">홈</a>
+              <a href="../blog/index.html">블로그</a>
+              <a href="../assignments/index.html" aria-current="page">과제</a>
+              <a href="../poc/index.html">POC</a>
+            </nav>
+            <button class="theme-toggle" type="button" data-theme-toggle>다크 모드</button>
+          </div>
+        </div>
+      </header>
+      <main class="wrap blog-main">
+      <article class="post">
+        <span class="badge">과제</span>
+        <p class="meta">2026-03-20 ~ 2026-12-16 · 노상록, 호중, 희승, 문종, 찬형</p>
+        <h1>공통 검토·기타 논의</h1>
+        <h2>논의 요약</h2>
+        <ul><li>추가로 양박사님이 같이 일하는 동료분이 임신이슈로 과제를 하나더 얹는바람에 내년에 케파가 없으시다네요</li><li>https://kr.linkedin.com/pulse/getting-started-animation-dsl-jose-luis-rios-trevino-5ki8c?tl=ko</li><li>https://aiflower.tistory.com/68</li><li>https://github.com/frankhart2018/animdsl</li><li>http://127.0.0.1:8765/index.html</li><li>PBS 폐지 이행 https://eiec.kdi.re.kr/policy/materialView.do?num=283290&amp;topic=P&amp;utm_source=chatgpt.com 국가과학기술연구회 소관 정부출연연구기관 (23개) https://www.nst.re.kr/www/contents.do?key=20&amp;utm_source=chatgpt.com</li></ul>
+        <h2>공유된 링크</h2><ul><li><a href="https://www.msit.go.kr/bbs/view.do?sCode=user&amp;mId=307&amp;mPid=208&amp;pageIndex=&amp;bbsSeqNo=94&amp;nttSeqNo=3187136&amp;searchOpt=ALL&amp;searchTxt=">https://www.msit.go.kr/bbs/view.do?sCode=user&amp;mId=307&amp;mPid=208&amp;pageIndex=&amp;bbsSeqNo=94&amp;nttSeqNo=3187136&amp;searchOpt=ALL&amp;searchTxt=</a></li><li><a href="https://www.kisa.or.kr/401/form?postSeq=3624&amp;page=2#fnPostAttachDownload">https://www.kisa.or.kr/401/form?postSeq=3624&amp;page=2#fnPostAttachDownload</a></li><li><a href="https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=021075&amp;bsnsYyDetail=2026&amp;sorgnBsnsCd=S051559&amp;bsnsAncmSn=1&amp;chngRcveDeFro=2026/04/21&amp;chngRcveDeTo=2026/05/11">https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=021075&amp;bsnsYyDetail=2026&amp;sorgnBsnsCd=S051559&amp;bsnsAncmSn=1&amp;chngRcveDeFro=2026/04/21&amp;chngRcveDeTo=2026/05/11</a></li><li><a href="https://www.youtube.com/live/DG5VjWDjJb8">https://www.youtube.com/live/DG5VjWDjJb8</a></li><li><a href="https://www.daehanship.com/">https://www.daehanship.com/</a></li><li><a href="https://www.finevt.com/about">https://www.finevt.com/about</a></li><li><a href="https://zdnet.co.kr/view/?no=20260605091110">https://zdnet.co.kr/view/?no=20260605091110</a></li><li><a href="https://foriauto.com/">https://foriauto.com/</a></li></ul>
+        <h2>대화 기록</h2>
+        <div class="thread-list"><article class="thread-item">
+        <div class="meta">2026-03-20 · 노상록</div>
+        <p>sangrok joined the channel.</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-03-20 · 노상록</div>
+        <p>산자부 과제 (4/20) 일정으로 나왔습니다 </p>
+        <p class="muted">첨부: (산업통상부 공고 제2026-196호) AI 응용제품 신속 상용화 지원사업 신규지원 대상과제 공고.hwp, (공고 제2026-196호)2026년도 산업현장문제해결형산업AI에이전트기술개발(R&amp;D) 사업 신규지원 대상과제 공고 (1).hwpx</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-07 · 노상록</div>
+        <p>시스원 과제 현황 합본입니다 </p>
+        <p class="muted">첨부: 연구과제_20260226_0407.xlsx</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-07 · 노상록</div>
+        <p>시스원 메신저에 박과장을 내가 초대할 수 없어서 AX아키텍처에서 올라온거 일단 합쳐서 공유했구요<br />손소장님께 해당 메시저 그룹에 박과장 초대해달라고 할께요<br />박과장이 취합버전을 관리할 수 있게 해주세요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-09 · 노상록</div>
+        <p>park-hee-seung added to the channel by sangrok.</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-09 · 노상록</div>
+        <p>hojung added to the channel by sangrok.</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-09 · 노상록</div>
+        <p>kimmoonjong added to the channel by sangrok.</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-09 · 노상록</div>
+        <p>chanhyeong added to the channel by sangrok.</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-10 · 노상록</div>
+        <p>@park-hee-seung <br />과기부  올 1월에 발표했던 내용을 제가 검색해 봤는데요.<br />아래 캡쳐 이미지 3개는 검색이 안되는데요. 상반기 나왔는지 하반기에 나오는지 확인해주세요<br />(하반기에 플랜B,C를 만들고자 합니다) <br />그리고, 의료/바이오 쪽하고, 산자부쪽 확인해주세요 </p>
+        <p class="muted">첨부: image.png, image.png, image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-13 · 호중</div>
+        <p>https://www.msit.go.kr/bbs/view.do?sCode=user&amp;mId=307&amp;mPid=208&amp;pageIndex=&amp;bbsSeqNo=94&amp;nttSeqNo=3187136&amp;searchOpt=ALL&amp;searchTxt=<br /></p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-13 · 노상록</div>
+        <p>@park-hee-seung 안녕하세요.<br />AX추진실 홍성훈부장입니다.<br /><br />지금 현재 추진실에서 제안준비를 진행하는  Nipa사업이 있습니다.<br />&quot;2026년 AI 응용제품 신속 상용화 지원사업(보안·네트워크·생활 등) 공모안내서 - AI기반 엔드프로덕트 상용화 지원 - Type&quot;의 2분과 입니다.<br /><br />지원분야 조건에.. 아래의 사항이 있는데요..<br />&quot;타부처 및 기관의 AX스프린트(AI응용제품신속상용화지원) 사업에 주관으로 신청한 경우, 본 지원 사업의 주관으로 신청할 수 없고,&quot;<br /><br />시스원이 주관사로 진행가능한지 확인부탁드립니다.<br />1<br />오후 02:08</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-04-13 · 노상록 · 답글</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png, image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-13 · 희승</div>
+        <p>@sangrok 이사님, AX BIX사업본부 과제 제안으로 기존 80명 이외 50명정도 추가인력 정보를 받아야 해서 메일로 요청 드렸습니다. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-15 · 문종</div>
+        <p>kimmoonjong 이(가) 채널 표시명을 (검토) 신규 과제에서 (과제) 신규 과제 검토(으)로 갱신함</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-17 · 희승</div>
+        <p>https://www.kisa.or.kr/401/form?postSeq=3624&amp;page=2#fnPostAttachDownload</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-22 · 희승</div>
+        <p>KISA 과제 빨리 제안해야해서 본사 들른김에 담당자 정보랑 시스원 책임자 누가 할건지 정해달라고 소장님께 직접 말씀드렸습니다. <br /> 시스원 책임자: 소장님<br /> 사업비: 0.75억<br /> </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-23 · 노상록</div>
+        <p>https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=021075&amp;bsnsYyDetail=2026&amp;sorgnBsnsCd=S051559&amp;bsnsAncmSn=1&amp;chngRcveDeFro=2026/04/21&amp;chngRcveDeTo=2026/05/11</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-23 · 노상록</div>
+        <p>전체 아키텍처 바로 그려주네요 ㅎㅎ</p>
+        <p class="muted">첨부: 265d2b60-0682-47e6-a0c9-ddd261fc0005.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-23 · 찬형</div>
+        <p>https://www.youtube.com/live/DG5VjWDjJb8<br />QnA 받고 있네요! </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-23 · 찬형</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-23 · 문종</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-23 · 희승</div>
+        <p>@sangrok 이사님, 업무협조전 상신하였습니다. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-28 · 노상록</div>
+        <p>https://www.daehanship.com/</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-28 · 노상록</div>
+        <p>일단, 수요는 찾았는데요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-28 · 노상록</div>
+        <p>내일 이야기해보시죠</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-29 · 노상록</div>
+        <p>https://www.finevt.com/about</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-13 · 노상록</div>
+        <p>🤔 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-13 · 희승</div>
+        <p>공유드렸떤 kiat과제는 영리기관은 제안이 불가능합니다. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-13 · 노상록</div>
+        <p>네 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-20 · 노상록</div>
+        <p>'AX거점센터 사업 ' 이 어떤건지 조사 부탁합니다 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-29 · 문종</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-30 · 문종</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: rn_image_picker_lib_temp_54821c3d-cfc2-4b3f-8c52-63f811122086.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-30 · 호중</div>
+        <p>역시 금요일 저녁에 올리고 퇴근했군요 ㅎㅎ</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-05 · 호중</div>
+        <p>https://zdnet.co.kr/view/?no=20260605091110<br />제가 이해하고 있는 시뮬레이션은 이런거라... </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-09 · 호중</div>
+        <p>어제 친구한테 슬쩍 물어 봤는데, LG 로봇 사업쪽에서는 현재 국산npu는 고려 안 하고 있다고 하네요.. 위에서 nvidia나 퀄컴쪽을 선호한다고..</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-06-09 · 노상록 · 답글</div>
+        <p>그렇겠네요 더 안정성이 검증된 쪽으로 할거 같네요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-11 · 희승</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: 3. 2026년도 한국형 ARPA-H 프로젝트 신규지원 대상과제 RFP 취합.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-11 · 문종</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: 1. 2026년도 한국형 ARPA-H 프로젝트 신규지원 대상과제 통합공고문.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-11 · 문종</div>
+        <p>산기평에서 신규과제 안내메일이 또 왔네요</p>
+        <p class="muted">첨부: rn_image_picker_lib_temp_1a1a5cc9-c0b4-4fb4-93c7-b71e10cee6a8.jpg</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-11 · 문종</div>
+        <p>돈은 적게 주는게 과제수는 엄청 많들어 놨네요 ㄷㄷ</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-11 · 노상록</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-11 · 노상록</div>
+        <p>근데, 7개 분야 내용 살짝 살펴보았는데요 <br />할게 없네요... </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-11 · 노상록</div>
+        <p>K-온디바이스 AI반도체 기술개발이라고 해서 혹시, 작년꺼인가 했는데 아니네요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-11 · 문종</div>
+        <p>네네 저도 살펴봤는데 역시나 작년기획하고 무관한듯합니다 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-11 · 문종</div>
+        <p>근데도 올해 k클라우드 얼라이언스 기획반 또 한다는 얘기는 있긴했습니나</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-18 · 노상록</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: (공고 2026-429) 2026년도 제2차 조선해양산업기술개발사업 신규지원 대상과제 공고문.pdf, 붙임 01. 품목개요서(상세 RFP).pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-18 · 노상록</div>
+        <p>요거 퀵하게 봐달라고 합니다 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-18 · 노상록</div>
+        <p>여기 품목 4번 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-18 · 호중</div>
+        <p>AMR(Autonomous Mobile Robot, 자율 이동 로봇)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-18 · 노상록</div>
+        <p>https://foriauto.com/</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-18 · 노상록</div>
+        <p>https://www.jobkorea.co.kr/recruit/co_read/c/forikore</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-19 · 문종</div>
+        <p>@channel <br />금일 논의한 중소기업 기술개발(R&amp;D) 지원사업 연구개발계획서 보내드립니다<br />요지는 과제 선정시 AI 파트(플랫폼 개발) 용역 의뢰입니다</p>
+        <p class="muted">첨부: 1. 연구개발계획서 양식_글로벌선도(수출지향형)_성창사 260611 (제출본).hwp</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-23 · 문종</div>
+        <p>@channel <br />금일 성창사에서 연락이 왔는데 이전에 지원했던 중기부 기술혁신과제가 선정이 되어서 이번에 제안한 중기부 글로벌 선도 과제는 드랍한다고 합니다(케파 이슈로 주관 1개까지만 가능, 용역건 드랍)<br /><br />이번에 성창사에서 산기평 기술수요조사서를 제출한다고하는데, 2027년 과제로 나오면 LG, 성창사, 시스원으로 같이 컨소로 들어가기로 하였습니다.<br /><br />참고 부탁드립니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-23 · 노상록</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: 260622 project.손석.TF 구성을 위한 기안문.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-23 · 노상록</div>
+        <p>박종진 이사가 본 tf구성하겠다고 합니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-23 · 노상록</div>
+        <p>ax융합실 추가 인력 요청해서,<br />저 1명 이외는 어렵다고 피드백 중입니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-08 · 호중</div>
+        <p>https://www.msit.go.kr/bbs/view.do?sCode=user&amp;mId=307&amp;mPid=208&amp;pageIndex=&amp;bbsSeqNo=94&amp;nttSeqNo=3187524<br /></p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-10 · 문종</div>
+        <p>https://www.iitp.kr/web/lay1/program/S1T44C51/iris/view.do?id=DSP2026006&amp;sort=latest&amp;cpage=1&amp;rows=10<br /><br />이거 금일 오후 3시까지라고 합니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-13 · 문종</div>
+        <p>수서-광주 12:43 착<br />광주-수서 17:19 발<br />이렇게 예약했습니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-22 · 문종</div>
+        <p>@channel 9시30분에 신규과제 프리뷰 다들 가능하신가요?<br />https://app.notion.com/p/Multi-AI-Agent-3a4043cbf9d0806aa718e35475b7383c<br /><br />위 과제 같이 살펴볼려고 합니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-22 · 찬형</div>
+        <p>중소 → 중견 전환 시점에 따라 <br />유예기간도 다른가봅니다  <br />3년 vs 5년 <br /><br />[중견기업 범위 | 중견기업 현황 | 중견기업정보마당](https://www.mme.or.kr/PGHI0020.do)<br /><br />---<br /><br />&gt; [[중소벤처기업부] 중소기업 ‘졸업 유예기간’ 5년으로 확대, 중소→중견기업 잇는 성장사다리 강화한다! - 2024.02.13](https://mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1048085&amp;cbIdx=86&amp;parentSeq=1048085)<br />... 동 개정안은 2월 20일 공포될 예정이며 공포일로부터 6개월 후 시행되어 **신규 유예 기업에게 적용**된다.<br /></p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-22 · 찬형</div>
+        <p>우와 <br />이런 사이트에 붙어있는 챗봇한테 이정도로 명쾌한 답변 듣는건 처음인거같습니다 <br /><br />아사달AI 라네요 <br />모델을 선택할 수 있네요 </p>
+        <p class="muted">첨부: image.png, image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-22 · 찬형</div>
+        <p>[중견기업 범위 | 중견기업 현황 | 중견기업정보마당](https://www.mme.or.kr/PGHI0020.do)</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-22 · 찬형 · 답글</div>
+        <p>오 홈페이지 고객사가 링크로 돼있네요 <br />들어가면 바로 챗봇 나와서 레퍼런스 체크 확실하네요 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-22 · 희승</div>
+        <p>아까 동국대 김흥수 교수님 ntis에서 찾아봤습니다. https://www.ntis.go.kr/hurims/detail/selectDetailInfo.do?hrstKOI=SzcxMDQxNjEwMDAwMw==&amp;apiGb=true&amp;returnURI=<br /><br />첨부파일은 과제 수행 리스트입니다. </p>
+        <p class="muted">첨부: 과제목록.xls</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-25 · 호중</div>
+        <p>https://youtu.be/A19PUauWGCo?si=zqtjpOkBgSTjXIDs<br />아이돌 콘서트는 이런 상황이군요.. 처음 알았네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-25 · 호중</div>
+        <p>본인확인을 이미 하고 있었군요.. 출입국 게이트 가능할 수도 있겠네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-27 · 문종</div>
+        <p>@park-hee-seung 과장님 성창사에서 바우처 사업 같이 제안하자고 연락보내셨는데 이게 저희가 살펴보던 바우처건이랑 같은건가요??</p>
+        <p class="muted">첨부: rn_image_picker_lib_temp_22752145-27f0-47b9-856c-7669230442bb.jpg</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-27 · 희승</div>
+        <p>완전 같은 사업건은 아닙니다. 우측 상단에 보니까 경남/울산/부산 요 지역 대상인것 같은데, 세부적인 것은 확인 해봐야 할 것 같아요! 공급기업 자격조건도 올해 초에 나온 조건이랑은 약간 다르긴하구요. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-27 · 문종</div>
+        <p>이 사업이라고 합니다. 공급 시스원 수요 성창사로 제안하자고 하시네요</p>
+        <p class="muted">첨부: rn_image_picker_lib_temp_9d8b0c96-28d5-4027-b6a5-b96ba25e5aa7.jpg</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-28 · 호중</div>
+        <p>https://bipa.kr/board/external/view?seq=85243</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-28 · 찬형</div>
+        <p>https://www.youtube.com/live/Xxe8hnGLuCw?si=-jGHoXeRL2vqqTEs&amp;t=16330<br /><br />공급기업 모집은 올해 마감 한거같네요 </p>
+        <p class="muted">첨부: image.png, image.png, image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-28 · 찬형</div>
+        <p>[AI바우처 사업관리시스템](https://pms.ai-voucher.or.kr/supply/pool/ax)<br /><br />AX 공급기업 목록 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-28 · 찬형</div>
+        <p>[AI바우처 사업관리시스템](https://pms.ai-voucher.or.kr/supply/pool)<br /><br />AI 바우처 공급기업은 1428건 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-28 · 문종</div>
+        <p>KETI 문체주 기술수요조사서 초안입니다</p>
+        <p class="muted">첨부: 문화콘텐츠·문화예술(엔터테크)디지털 트윈 이동형 출입게이트@KETI 초안.hwp</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-30 · 노상록</div>
+        <p>@kimmoonjong @park-hee-seung 지금까지 제출하신 수요조사서 리스트 및 제출 파일 확인 부탁합니다<br />드라이브에 안보이는데요. 드라이브에도 넣어주세요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-30 · 희승 · 답글</div>
+        <p>과제 준비시트에 제출 완료한 수요조사서는 구글드라이브 링크 걸어놨습니다. 성창사가 제출한 수요조사서는 파일 확보중입니다</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-30 · 노상록 · 답글</div>
+        <p>요 링크인가요? <br />https://docs.google.com/spreadsheets/d/1ftYoWPgtQxYpVZcCiJuRPeP-v6iLaTWQP2_laW8GMaY/edit?gid=0#gid=0</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-30 · 희승 · 답글</div>
+        <p>https://docs.google.com/spreadsheets/d/1u403Eq9_CShMeP84ss6VzYNW9OneYQVG/edit?pli=1&amp;gid=1678052684#gid=1678052684<br /><br />이 링크입니다. 수요조사서는 따로 구글시트를 관리하는 것 보다 추가 탭으로 관리하자고 문종부장이랑 논의해서 맨 앞에 탭으로 빼놨습니다. </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-30 · 노상록 · 답글</div>
+        <p>링크를 공지에 올려주시거나 노션에서 찾을 수 있게 부탁합니다 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-30 · 희승 · 답글</div>
+        <p>https://app.notion.com/p/4-321043cbf9d080f99f5bf62bd61ed9d0</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-05 · 문종</div>
+        <p>에이텍 공장 현장사진 공유드립니다. 과제 기획 드라이브에도 올려 놓겠습니다</p>
+        <p class="muted">첨부: 에이텍 공장.zip</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-05 · 찬형</div>
+        <p>NAS 공유 폴더에도 넣어두겠습니다 ~ 나중에 `구글 드라이브 → NAS 미러/백업` 설정 하기전까지<br /><br />```powershell<br />\\soaxnas\soaxconv\자료실\기타-협력사 회사,제품,업무 소개 자료<br />```<br /><br />https://192.168.219.40:5001/d/f/18wYDQW5EYiYD7SO77SxAZnG9fwEGGCW<br /><br />---<br /><br />- 접속 : `각자 계정` / `Sysoneax!23`</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-06 · 문종</div>
+        <p>https://www.mssmiv.com/portal/apply/ApplyPeformMain<br />중기부 바우처 공급기업 등록관련</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-11 · 노상록</div>
+        <p>KETI 버전은 아래 폴더에 있는게 제출본인가요? <br />url: 공유드라이브\1. 기획제안\2027년\2027년 수요조사\[KOCCA]문화콘텐츠 다국어@수요조사@2026.1231\KETI 작성본</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-11 · 노상록 · 답글</div>
+        <p>@kimmoonjong </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-11 · 문종 · 답글</div>
+        <p>해당 작성본은 초안으로 아직 작업중입니다 뒤에 v1으로 이름 표기해 놓겠습니다</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-11 · 노상록 · 답글</div>
+        <p>네, 와이즈넛에서 공유해달라고 해서 공유해드렸구요</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-11 · 노상록 · 답글</div>
+        <p>요거는 권이사님이 제출하신 버전이라고 합니다 </p>
+        <p class="muted">첨부: 문화콘텐츠·문화예술(인공지능)생성형 AI Agent 기반 K-컬처 라이브 공연 암표 유통 지능형 탐지 및 현장운영 지원 플랫폼(권준성).hwp</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-14 · 찬형</div>
+        <p>sysoneaxone 님이 chanhyeong에 의해 채널에 추가되었습니다.</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-14 · 찬형</div>
+        <p>@sysoneaxone 공용 계정입니다 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-18 · 노상록</div>
+        <p>https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=023537&amp;ancmPrg=ancmPre</p>
+        <p class="muted">첨부: 2026년도_제2차_기계장비산업기술개발사업_신규지원_대상과제_공고.hwp.hwpx, 품목개요서.hwp</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-18 · 노상록</div>
+        <p>지난 번에 이야기나왔던 과제인데요. <br />A3가 M.AX 기관으로 선정되었다고 하네요 (가산점 1점) </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-18 · 노상록</div>
+        <p>지방 수요 참여하면 가산점 5점..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-18 · 노상록</div>
+        <p>품목(제조 노하우 유출방지 보안) 에 대해서 검토해서 의견 부탁합니다 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-19 · 희승</div>
+        <p>@sangrok @kimmoonjong 예전에 공공사업부에 근무했던 양인석이사님이 과제 제안때문에 저한테 개인 연락이 왔는데, ECHO IT라는 회사에 재직하고 계시더라구요. 이번 제안하는 과제 주관으로 가능한지를 좀 보고 있는데 ERP쪽 업체라 어려울 것 같긴합니다. 저희 협력 업체로 하나 추가해놓겠습니다. </p>
+        <p class="muted">첨부: 에코아이티소개서_202504.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-19 · 호중</div>
+        <p>여기가 공급망 솔루션 개발 한다고 주관 하면 나쁘지 않을 것 같은데요?</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-19 · 호중</div>
+        <p>아.. 저쪽은 컨소 구성과 제안은 이미 끝난거군요.. 우리가 끼어들 자리는 없고</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-19 · 희승</div>
+        <p>네네. 개인적으로 제안할때 궁금한사항이 있어서 연락주신거더라구요. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-19 · 찬형</div>
+        <p>일단 notion db 에 추가해봤습니다 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-20 · 호중</div>
+        <p>https://m.etnews.com/20260807000331?obj=Tzo4OiJzdGRDbGFzcyI6Mjp7czo3OiJyZWZlcmVyIjtOO3M6NzoiZm9yd2FyZCI7czoxMzoid2ViIHRvIG1vYmlsZSI7fQ%3D%3D<br /></p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-25 · 찬형</div>
+        <p>| 구분 | 내용 | <br />| :--: | :--: | <br />| 품목번호 | 2026-제조기반생산시스템-03 | <br />| 품목명 | 전기로 고위험 작업 대체와 생산성 향상을 위한 AI자율운영 시스템 개발 |<br />| 연구개발기간 | 40개월 이내 | <br />| 연구개발비 | ’26년 14억원 이내(총 정부지원연구개발비 63억원 이내) | <br /><br />그나마 관련 있어 보이는 것..? 노랑색 칠해봤습니다 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-25 · 노상록 · 답글</div>
+        <p>들어가게 되면, 라베링 데이터셋 구축 정도이지 않을까 싶은데요<br />해당 데이터 및 AI모델 학습데이터 형식 이해하는 의미로 ㅎㅎ</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-04 · 문종</div>
+        <p>https://www.iris.go.kr/contents/retrieveBsnsAncmView.do</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-09-04 · 찬형 · 답글</div>
+        <p>의도하신 링크가 아닌것같습니다</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-09-04 · 문종 · 답글</div>
+        <p>해당페이지로 들어가서 링크 따도 안되네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-15 · 문종</div>
+        <p>이전에 서원배 과장님으로부터 받았던 유라클 자료 공유드립니다<br /><br />https://drive.google.com/drive/folders/18iH4Jgu2SZs0-OUjDnIKQf0EOIhiztjG<br />드라이브에도 저장되어 있습니다</p>
+        <p class="muted">첨부: (유라클) 회사소개서_2026_v2.pdf, [유라클] AURDA 제품소개서_v1.3.pdf, [유라클] Athena Code Assistant 제품소개서_v1.6.pdf, [유라클] Athena 제품소개서_v1.4.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-18 · 호중</div>
+        <p>[지식공간(Knowledge Space) - Google Drive](https://drive.google.com/drive/u/0/folders/1tPXf59_B3SYP4EJUNUWoKAN1dFTi2uML)<br />@sangrok 데이터 관련 기획하실 때 참고할만한 아이디어 하나 만들어 봤습니다. markdown 문서입니다</p>
+        <p class="muted">첨부: 01.지식공간(Knowledge Space) 개념제안서.md, 02.지식공간 기술개념 정의.md, 03.지식공간 3대 연구주제.md, 04.연구주제 차별점.md, 05.세부연구 내용.md</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-23 · 호중</div>
+        <p>간단히 보면, **연구 범위는 일부 겹치지만 동일한 과제는 아닙니다.** 첨부문서는 Knowledge Space의 전체 개념보다는 **실세계 시계열·멀티모달 관측을 AI가 사용할 수 있는 지식 데이터로 변환·갱신하는 하위 기반기술**에 더 가깝습니다.<br /><br />### 범위 비교<br /><br />| Knowledge Space 연구축 | 첨부문서와의 중복도 | 관계 |<br />| --- | --: | --- |<br />| **1\. Semantic Continuity &amp; Reconstructability** | **중간~높음** | 원천 관측·시점을 정본으로 보존하고, 모델별 입력은 파생하여 모델 변경 후에도 재사용한다는 부분이 직접 연관 |<br />| **2\. Adaptive Semantic Materialization** | **높음** | 연속 관측에서 상태·사건·객체·시간·근거를 추출해 지식구조로 만드는 부분이 매우 가까움 |<br />| **3\. Bidirectional Semantic Compilation** | **낮음** | 첨부과제는 지식→문서 생성 및 문서 수정→지식 역반영을 거의 다루지 않음 |<br /><br />첨부문서의 핵심은 센서·영상·음향·로그에서 **상태와 사건을 자동 추출하고, 원천 관측 구간과 연결하여 시간에 따라 갱신되는 AI-Ready 지식 데이터로 만드는 것**입니다. 특히 원천 수치와 시점을 보존하면서 모델별 입력 표현을 별도로 파생한다는 설계는 Semantic Continuity와 상당히 유사합니다. 또한 원천 수치·시점의 정본 보존, 근거 구간 추적, 새로운 관측이나 정정 발생 시 영향 범위만 갱신한다는 목표가 명확합니다.<br /><br />### 가장 많이 겹치는 부분: Adaptive Semantic Materialization<br /><br />첨부문서에서 가장 직접적으로 겹치는 부분은 2축입니다.<br /><br />우리 연구의:<br /><br />&gt; `Latent information → 필요한 의미 추출 → Explicit Semantic Structure`<br /><br />와 첨부문서의:<br /><br />&gt; `연속 관측 → 구간화 → 상태/사건/객체/시간/근거 추출 → 지식 데이터`<br /><br />가 기술적으로 상당히 가까운 흐름입니다.<br /><br />실제로 첨부문서는 이기종 관측의 시공간 정합, 상태·사건 추출, 정본과 모델별 입력 형식 분리, 근거 연결 및 변경분 갱신을 주요 세부기술로 두고 있습니다.<br /><br />다만 중요한 차이가 있습니다. 첨부문서는 **관측 데이터라는 특정 영역에서 “무엇을 상태와 사건으로 구조화할 것인가”가 이미 상당 부분 정해져 있습니다.** 반면 우리가 정의한 Adaptive Semantic Materialization은 더 상위 문제입니다.<br /><br />&gt; **어떤 의미를 구조화할지 자체를 동적으로 판단하고, 구조화 수준을 올리거나 낮추는 것**<br /><br />까지 연구대상으로 합니다.<br /><br />따라서 첨부과제는 Adaptive Materialization의 **특정 도메인 구현 사례**에 가까우며, 우리가 정의한 `Materialization Utility`, `Granularity Decision`, `Promotion/Demotion`까지 포함하는 것은 아닙니다.<br /><br />### Semantic Continuity는 철학은 유사하지만 연구 질문이 다름<br /><br />첨부문서도 매우 유사한 문제의식을 가지고 있습니다.<br /><br />특히:<br /><br />&gt; 원천 데이터는 그대로 두고 모델별 입력 형식은 파생하며, 모델이 바뀌어도 원본 데이터부터 다시 만들지 않는다.<br /><br />는 원칙이 있습니다.<br /><br />또한 모델 교체 이후에도 원천 관측과 사건 정본을 지속적인 데이터 자산으로 재사용한다는 효과를 명시하고 있습니다.<br /><br />하지만 차이가 있습니다.<br /><br />**첨부문서**<br /><br />&gt; 모델이 바뀌어도 원천 관측 데이터와 사건 데이터를 재사용할 수 있는가?<br /><br />**Knowledge Space**<br /><br />&gt; 모델·스키마·표현기술이 바뀌어도 **원래 인간의 의미와 맥락을 얼마나 충실하게 재구성할 수 있는가?**<br /><br />따라서 첨부과제는 **Data Reusability / Evidence Preservation**, 우리 연구는 이를 더 일반화한 **Semantic Reconstructability**라고 볼 수 있습니다.<br /><br />### 3축은 거의 겹치지 않음<br /><br />Bidirectional Semantic Compilation은 오히려 명확한 차별영역입니다.<br /><br />첨부문서는 기본적으로:<br /><br />&gt; 관측 → 지식 데이터 → AI 활용<br /><br />방향입니다.<br /><br />반면 Knowledge Space의 3축은:<br /><br />&gt; Knowledge State → 문서/PPT/UI  <br />&gt; 문서/PPT/UI의 인간 수정 → Semantic Diff → Knowledge State 변경<br /><br />이라는 **양방향 변환**을 연구합니다.<br /><br />첨부문서에서도 “문서와 표에 기록된 정적 지식의 구조화와는 차별화하고, 계속 들어오는 관측 데이터에서 상태와 사건을 생성하는 것이 연구범위”라고 명시하고 있습니다. 따라서 정적 문서·표현과 Knowledge State 사이의 양방향 변환은 첨부과제의 의도적인 범위 밖에 가깝습니다.<br /><br />### 두 연구의 관계를 가장 자연스럽게 정의하면<br /><br />둘을 경쟁·중복 과제로 보기보다는 다음 관계가 가장 자연스럽습니다.<br /><br />    실세계<br />    센서 / 영상 / 음향 / 로그<br />              ↓<br />    [첨부문서 연구]<br />    AI-Ready 시공간 관측 지식 데이터<br />              ↓<br />    ────────────────────────<br />          Knowledge Space<br />    ────────────────────────<br />              ↓<br />    Semantic Continuity<br />    Adaptive Materialization<br />    Bidirectional Compilation<br />              ↓<br />    AI / Agent / Human<br />              ↓<br />    문서 / 분석 / 의사결정 / 표현<br /><br />즉 첨부문서는 **“실세계 관측을 Knowledge Space에 넣을 수 있는 의미 있는 지식으로 만드는 Ingestion / Grounding 기술”**로 볼 수 있습니다.<br /><br />Knowledge Space는 그 위에서 **실세계 관측뿐 아니라 문서·대화·아이디어·판단·설계 등 훨씬 넓은 정보를 대상으로 의미를 장기 보존하고, 필요에 따라 구조화하며, 인간의 표현과 양방향으로 연결하는 상위 정보체계**입니다.<br /><br />따라서 연구기획 관점에서는 **2축의 일부가 가장 강하게 겹치고, 1축은 문제의식과 기반기술이 연결되며, 3축은 상당히 독립적**이라고 정리하는 것이 가장 적절합니다.</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-20 · 찬형</div>
+        <p>2022-04-11 16:00 '중견·중소기업 상생형 혁신도약 사업' 예타 통과…정부, 내년부터 10년간 5800억원 투입<br /><br />https://m.etnews.com/20220411000159?obj=Tzo4OiJzdGRDbGFzcyI6Mjp7czo3OiJyZWZlcmVyIjtOO3M6NzoiZm9yd2FyZCI7czoxMzoid2ViIHRvIG1vYmlsZSI7fQ%3D%3D</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-10-20 · 찬형 · 답글</div>
+        <p>10년짜리 야로일수도 있습니다 ㄷㄷ </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-23 · 찬형</div>
+        <p>##### 2017.09.29 - [SPRI 소프투에어정책연구소] 민간투자기반의 정보화사업 추진사례와 정책동향 #민간투자<br /><br />https://spri.kr/posts/view/21885?code=industry_trend<br /><br />- 민간투자사업의 정의와 의의<br />  - ( 정의) 기존에 정부가 건설 및 운영하던 **사회기반시설**을 **민간의 자본**과 경영기법을 유치하여 구축·운영하는 사업<br />  - ( 의의) 정부 재정한계를 보완하고 민간의 창의와 효율을 활용하여 공공부문의 비효율을 극복하고 더 나은 적격성을 확보할 수 있는 사업 추진체계<br /><br />---<br /><br />- 2026.11.03(화) 14시 - [[NIA 한국지능정보사회진흥원] 2026년 민간투자형 SW사업 통합설명회](https://www.kppp.or.kr/sub_board/view.php?board_name=board03&amp;idx=1044)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-29 · 찬형</div>
+        <p>문민주과장 대구 임상 과제 현황 공유 받았습니다, 대외비라합니다<br /><br />&gt; - 심사위원? 한분 섭외? 포섭? 완 → 확도 높을것으로 기대 중<br />&gt; - 컨소 구성 중 but 병원을 못구한 상태, 상무?님이 컨택 시도 중</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-03 · 노상록</div>
+        <p>4번과제 컨소시엄구성(안)입니다. <br />찾아보니 '퓨처메인'이라는 곳이 나오네요</p>
+        <p class="muted">첨부: 3차기계장비기술개발-컨소시엄구성(안).xlsx</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-03 · 노상록</div>
+        <p>TRL5에서 시작이라서 기존 설비 이상진단AI 제품이 있는 곳이 들어와야 할 거 같습니다 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-03 · 노상록</div>
+        <p>오전에 의견 반영해서 웨이버스가 산업인력공단과 참여가 가능한 지 확인하겠습니다. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-05 · 호중</div>
+        <p>https://www.khan.co.kr/article/201406061635131</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-05 · 호중</div>
+        <p>이미 10년전 이야기고요..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-05 · 호중</div>
+        <p>https://m.blog.naver.com/dxsuckit69/223117975418<br />요것도 몇 년 된 이야기..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-05 · 호중</div>
+        <p>https://www.solnews.co.kr/news/articleView.html?idxno=83974</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-05 · 노상록</div>
+        <p>이교수님이 27년 기획 내용 하나 더 던져 주셨어요 ㅎㅎ</p>
+        <p class="muted">첨부: 중소제조기업 피지컬 제조AI 실증사업 개요.hwp</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-05 · 노상록</div>
+        <p>https://www.mss.go.kr/site/gyeongnam/ex/bbs/View.do?bcIdx=1072169&amp;cbIdx=255</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-05 · 노상록</div>
+        <p>https://www.smart-factory.kr/usr/np/nm/ma/noticeMatterDetail?bbsCd=00000002&amp;bbsSn=1207&amp;bizClsfCd=88888888</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-05 · 노상록</div>
+        <p>https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-06 · 찬형</div>
+        <p>https://it.chosun.com/news/articleView.html?idxno=3000000000032<br /><br />어라 방금 뉴스기사 보다가 반려로봇 관련된게 보이네요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-17 · 희승</div>
+        <p>https://drive.google.com/drive/folders/1QV9XHYvCdWrIt1mzUbgyM-4E9z747AhQ?usp=drive_link</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-17 · 문종 · 답글</div>
+        <p>https://www.ddaily.co.kr/page/view/2026111220064065062</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-17 · 문종 · 답글</div>
+        <p>https://www.joongang.co.kr/article/25478979</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-17 · 희승</div>
+        <p>https://docs.google.com/spreadsheets/d/1dixhhAk5wVuIiP-xStkXnYPdODR4h4vbwMC1uN-Hjko/edit?gid=0#gid=0</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-18 · 찬형</div>
+        <p>후보과제7번 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-18 · 노상록</div>
+        <p>https://www.dwbnews.kr/news/articleView.html?idxno=125103</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-18 · 노상록</div>
+        <p>https://test2.xrcloud.online/</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-18 · 노상록</div>
+        <p>https://test.xrcloud.online/</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-18 · 노상록</div>
+        <p>https://2027.xrcloud.online/</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-19 · 문종</div>
+        <p>RAMS git에도 todo list 올려주시면 좋을것 같습니다!</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-19 · 노상록</div>
+        <p>https://www.kisa.or.kr/401/form?postSeq=3785<br />이런게 있었군요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-19 · 노상록</div>
+        <p>https://www.kisa.or.kr/401/form?postSeq=3786</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-19 · 호중</div>
+        <p>꽤 세분화 해서 수요조사가...</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-19 · 노상록</div>
+        <p>손소장님이 기획위원으로 신청을 하시고 우리가 팔로우업하는 구조가 좋았을거 같네요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-21 · 노상록</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: 6번과제_서사보존형미디어재구성_제안.mp4, 7번과제_연출특성메타모델_제안.mp4</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-21 · 노상록</div>
+        <p>SBS에 pdf본 2개와 설명 영상을 보내고 차주 초에 일정 잡아서 협의 미팅을 하고자 합니다. </p>
+        <p class="muted">첨부: 6번과제_서사보존.미디어제어_제안용@시스원.pdf, 7번과제_연출특성.방송제작_제안용@시스원.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-21 · 호중</div>
+        <p>쉽고 빠르게 만들 수 있는 건 좋은데 ai딸깍으로 만들었다...가 되니까 성의 없어 보이는건 어쩔 수 없네요.. ㅎ</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-21 · 노상록</div>
+        <p>고민하다가 pdf자료랑 설명 영상도 일단, 메일로 같이 보냈어요. <br />권부장 참조했고 차주 초 일정 잡히면 같이 이동하시죠. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-21 · 노상록</div>
+        <p>codex, claude는 준법 정신이 철저해서 아무리 돌려도 sbs콘텐츠가 있는 자료는 영상으로 안 만들어주네요 (스크린 처리 ㅋ)<br />제미나이는 그런거 없네요. 시키면 시키는 데로 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>6,7번 과제 모두 '실제 상용화'를 할 기관(산업계)가 시스원이 되는 구조 같은데... 이거 먹히려나요..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 노상록</div>
+        <p>SBSi가 적절</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>미디어 테크 기업이 하나 끼어있으면 좋을 것 같네요...</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>SBSi-SBS 구조는 좀 약해 보여서요.. 6번, 7번의 핵심이 되는 기술이 있고, 그에 관련된 업체가 있을 것 같은데.. 좀 조사 해 봐야겠네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 노상록</div>
+        <p>네, 6번은 비용이 작은데 7번은 컨소를 더 크게 가기는 해야 할 거 같아요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>https://www.gemiso.co.kr/solutions/maia/</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>지난번에 잠깐 봤던 제머나이..</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-23 · 노상록 · 답글</div>
+        <p>네 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>[에스제이테크놀로지 - 제품소개](https://www.esjee.co.kr/v2021/content/products.html)<br />[AI 미디어 솔루션 | 맥스나인](https://maxnine.com/home/ai/)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>ETRI-제머나이소프트 연관 가능성. 세션 내용에 SBS-맥케이도 포함되어 있습니다</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-23 · 노상록 · 답글</div>
+        <p>임수정 대표의 가죽재킷이 젠슨황이 떠오르네요 ㅎ</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>모피어스 스튜디오가 김부장 AI 만든데네요..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 노상록</div>
+        <p>ETRI가 나올 수 있다면, 제머나이소프트 조합 구성이 예상되는 군요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-23 · 호중 · 답글</div>
+        <p>http://journal.kobeta.com/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B8%B0%EC%88%A0%EC%9D%B8%EC%97%B0%ED%95%A9%ED%9A%8C-19%EC%9D%BC-broadcasttechcon-2026-%EA%B0%9C%EC%B5%9C/</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>[도스트일레븐 | DOST11](https://www.dost11.com/ko/)<br />K-FAST 얼라이언스 참여기업. MBC 사내벤처 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>['방송영상 AI 데이터' 구축 MBC·KT ENA·KBS 컨소시엄 등 선정 :: 공감언론 뉴시스 ::](https://www.newsis.com/view/NISX20250808_0003284384)<br />MBC+도스트11 + 제머나이 + ETRI인 컨소도 있었네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>[&quot;말만 하면 AI가 영상 편집&quot;…정부, 방송미디어 R&amp;D에 727억 투입 :: 공감언론 뉴시스 ::](https://www.newsis.com/view/NISX20260430_0003613403)<br />제머나이소프트는 이런 사업도 수주했었네요.. 역시나 KETI와 ETRI 포함..</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-23 · 호중</div>
+        <p>아, 제머나이 소프트 저 과제는 기존에 확인했던 &quot;개인 맞춤형 영상 자동생성 및 삽입 기술개발&quot; 이네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-26 · 노상록</div>
+        <p>@hojung 차주 화,수 중에 웨이버스에 AXONE 소개 시연하고 과제 협력 미팅하려고 하는데 시간 되나요? </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-27 · 희승</div>
+        <p>@sangrok https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99835&amp;bcIdx=30199&amp;parentSeq=30199<br /><br />nia평가위원 후보자 공지인데요, 이사님 한 번 보시는게 좋을 것 같습니다. </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-27 · 찬형 · 답글</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-27 · 찬형</div>
+        <p>[:notion: RnD써클@중견중소상생과제 온라인 컨설팅 (26/11/27 금)](https://app.notion.com/p/RnD-26-11-27-425bcbc97c3381cd9631dd2580073dcb?source=copy_link) #회의록<br /><br />nas : <br /><br />```powershell<br />\\soaxnas\soaxconv\자료실\기타-협력사 회사,제품,업무 소개 자료\2026.11.27@[RnDCircle]컨설턴팅<br />```<br /><br />&gt; **Subject :** \[알앤디써클\] 시스원 정부과제 상담 안내(11.27(금) 10시 30분)  <br />노상록 님, 안녕하세요.  <br />알앤디써클 서하늘입니다.  <br />오늘 진행하는 정부과제 상담 일정을 안내드립니다.  <br />상담에서는 10월 19일 보내드린 정부 R&amp;D 적합 사업 검토 리포트와 관련해  <br />귀사가 신청할 수 있는 사업의 신청 요건과 ’27년 접수 일정을 설명드립니다.  <br /></p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-01 · 노상록</div>
+        <p>이정헌교수님께서 보안이라고 공유?해주신 내용입니다. </p>
+        <p class="muted">첨부: 중소제조기업 피지컬 AI 실증사업_관련자료01_사업기획.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-04 · 찬형</div>
+        <p>##### KEIT SROME, NTIS 선정과제 수집 뷰어<br /><br />http://192.168.219.101:15001/<br />포털에도 등록해뒀습니다 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-04 · 찬형 · 답글</div>
+        <p>@hojung </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-04 · 노상록</div>
+        <p>연구처가 컨택 포인트이겠죠? </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-04 · 호중</div>
+        <p>그렇겠네요 ~연구소 로 되어있는 조직이 있네요.. 전통한국 연구소? 정도가 비슷해 보이는..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-04 · 찬형</div>
+        <p>##### SROME 2027년도 바이오헬스분야(바이오/의료기기·헬스케어) 산업기술 R&amp;D 기획대상과제 인터넷공시<br /><br />https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveIntrnDsclsDtlView.do?sbjtPlnnAncmId=001028<br /><br />- 2026-12-04 ~ 14<br />- 대상 : 2027년 바이오헬스분야(바이오/의료기기·헬스케어) 산업기술 R&amp;D사업 내 39개 과제<br /></p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-04 · 찬형</div>
+        <p>[중소벤처기업부 사업안내 &gt; 지원사업 소개](https://www.smart-factory.kr/usr/bg/si/ma/sprtBizItdc)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-07 · 희승</div>
+        <p>@chanhyeong @kimmoonjong 낼 오전10시쯤에 바우처사업 등록 관련해서 AiWACS 제품 3개 먼저 초안 리뷰하고  최종적으로 어떻게 솔루션 세부 설명자료에 적을지 논의하려고 하는데 시간 괜찮으신가요? </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-07 · 희승</div>
+        <p>https://docs.google.com/spreadsheets/d/1Pfx6cCapRN5hO-Jo20nmDtaV6hKR60QV2jKQCW3aa88/edit?gid=0#gid=0<br /><br />일단 여기에 내용 정리중에 있습니다. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-07 · 희승</div>
+        <p>https://drive.google.com/drive/folders/10ay9bTmuhHbEhml5eRaHB_iRxHBsjMk3?usp=drive_link<br /><br />연구소에서 전달받은 제품 초안은 여기에 저장해놨습니다.</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-08 · 희승</div>
+        <p>@chanhyeong 과장님, 개발팀으로부터 AI모델 학습결과서랑 관련 자료 아카이빙 해놨는데, 내용 봐주실 수 있으신가요? </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-08 · 문종</div>
+        <p>@all 양윤모박사님 통해 내년에 센터에서 나가는 과제 리스트 받았습니다 3-1, 3-4, 3-5나간다고 하고 아직 컨소구성은 하지않은상태라고 합니다. <br />디지털트윈 수요 및 기획했던부분은 진행 안됫다고하네요 <br />iitp 공시에있는 디지털트윈쪽 물어봤는데 일부섞여있는거 같다고는 하지만 여튼 keti에서 드라이브하는것 같지는 않습니다</p>
+        <p class="muted">첨부: rn_image_picker_lib_temp_e0f58109-1f18-44ae-b4e2-32d7b4a0e45d.jpg</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-08 · 문종 · 답글</div>
+        <p>추가로 산기평에서 제조AI핵심기술개발과제 나오면 총괄로해서 나간다고 하시네요. 일단 대외비여서 사진으로 몰래(?) 받았습니다. 유출주의해주세요 ㅎㅎ</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-08 · 문종 · 답글</div>
+        <p>추가로 양박사님이 같이 일하는 동료분이 임신이슈로 과제를 하나더 얹는바람에 내년에 케파가 없으시다네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-11 · 호중</div>
+        <p>https://kr.linkedin.com/pulse/getting-started-animation-dsl-jose-luis-rios-trevino-5ki8c?tl=ko</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-11 · 호중</div>
+        <p>https://aiflower.tistory.com/68</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-11 · 호중</div>
+        <p>https://github.com/frankhart2018/animdsl</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-15 · 문종</div>
+        <p>http://127.0.0.1:8765/index.html</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-15 · 문종</div>
+        <p>PBS 폐지 이행<br />https://eiec.kdi.re.kr/policy/materialView.do?num=283290&amp;topic=P&amp;utm_source=chatgpt.com<br /><br />국가과학기술연구회 소관 정부출연연구기관 (23개)<br />https://www.nst.re.kr/www/contents.do?key=20&amp;utm_source=chatgpt.com</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-16 · 희승</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: rn_image_picker_lib_temp_df51499a-d1fa-4240-a056-6a5e706919ea.jpg</p>
+      </article></div>
+      </article>
+    </main>
+      <footer class="site-footer">
+        <p class="footer-motto">우주만큼 바다만큼 모래만큼</p>
+      </footer>
+    </div>
+  </div>
+  <script src="../assets/js/site.js?v=20261224c"></script>
+  <script src="../assets/js/catalog.js?v=20261224c"></script>
+  <script src="../assets/js/assignments-data.js?v=20261224c"></script>
+  <script src="../assets/js/blog-nav.js?v=20261224c"></script>
+</body>
+</html>

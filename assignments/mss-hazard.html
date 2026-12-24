@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>중기부 위험·유해공정 실증 · Penbell Tech Note</title>
+  <script>
+    (function () {
+      var saved = localStorage.getItem("penbell-tech-note-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      var sidebar = localStorage.getItem("penbell-tech-note-sidebar");
+      document.documentElement.setAttribute("data-sidebar", sidebar === "closed" ? "closed" : "open");
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261224c" />
+</head>
+<body data-root="../">
+  <div class="app-frame">
+    <aside class="app-side" id="app-side">
+      <div class="side-top">
+        <a class="side-brand" href="../index.html">
+          <strong>Penbell Tech Note</strong>
+          <span>기술 기록과 프로토타입</span>
+        </a>
+        <button class="sidebar-toggle" type="button" data-sidebar-toggle="close" aria-controls="app-side">접기</button>
+      </div>
+      <label class="side-search">
+        <span>검색</span>
+        <input id="blog-search" type="search" placeholder="페이지, 문서 내용 검색" autocomplete="off" />
+      </label>
+      <nav id="page-tree" aria-label="페이지 목록"></nav>
+    </aside>
+    <div class="app-main">
+      <button class="sidebar-reopen" type="button" data-sidebar-toggle="open" aria-controls="app-side" hidden>메뉴 열기</button>
+      <header class="site-header">
+        <div class="wrap">
+          <a class="brand" href="../index.html">
+            <strong>Penbell Tech Note</strong>
+            <span>기술 기록과 프로토타입</span>
+          </a>
+          <div class="header-actions">
+            <nav>
+              <a href="../index.html">홈</a>
+              <a href="../blog/index.html">블로그</a>
+              <a href="../assignments/index.html" aria-current="page">과제</a>
+              <a href="../poc/index.html">POC</a>
+            </nav>
+            <button class="theme-toggle" type="button" data-theme-toggle>다크 모드</button>
+          </div>
+        </div>
+      </header>
+      <main class="wrap blog-main">
+      <article class="post">
+        <span class="badge">과제</span>
+        <p class="meta">2026-12-22 ~ 2026-12-22 · 노상록</p>
+        <h1>중기부 위험·유해공정 실증</h1>
+        <h2>논의 요약</h2>
+        <ul><li>이정헌교수님께 중기부 준비하겠다고 말씀드렸습니다. (2.위험·유해공정 실증지원) 사업은 아직 기획 중인데 준비하라고 하시네요</li></ul>
+        
+        <h2>대화 기록</h2>
+        <div class="thread-list"><article class="thread-item">
+        <div class="meta">2026-12-22 · 노상록</div>
+        <p>이정헌교수님께 중기부 준비하겠다고 말씀드렸습니다. <br />(2.위험·유해공정 실증지원) 사업은 아직 기획 중인데 준비하라고 하시네요 </p>
+        
+      </article></div>
+      </article>
+    </main>
+      <footer class="site-footer">
+        <p class="footer-motto">우주만큼 바다만큼 모래만큼</p>
+      </footer>
+    </div>
+  </div>
+  <script src="../assets/js/site.js?v=20261224c"></script>
+  <script src="../assets/js/catalog.js?v=20261224c"></script>
+  <script src="../assets/js/assignments-data.js?v=20261224c"></script>
+  <script src="../assets/js/blog-nav.js?v=20261224c"></script>
+</body>
+</html>

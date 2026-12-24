@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>공고·RFP 정리 · Penbell Tech Note</title>
+  <script>
+    (function () {
+      var saved = localStorage.getItem("penbell-tech-note-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      var sidebar = localStorage.getItem("penbell-tech-note-sidebar");
+      document.documentElement.setAttribute("data-sidebar", sidebar === "closed" ? "closed" : "open");
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261224c" />
+</head>
+<body data-root="../">
+  <div class="app-frame">
+    <aside class="app-side" id="app-side">
+      <div class="side-top">
+        <a class="side-brand" href="../index.html">
+          <strong>Penbell Tech Note</strong>
+          <span>기술 기록과 프로토타입</span>
+        </a>
+        <button class="sidebar-toggle" type="button" data-sidebar-toggle="close" aria-controls="app-side">접기</button>
+      </div>
+      <label class="side-search">
+        <span>검색</span>
+        <input id="blog-search" type="search" placeholder="페이지, 문서 내용 검색" autocomplete="off" />
+      </label>
+      <nav id="page-tree" aria-label="페이지 목록"></nav>
+    </aside>
+    <div class="app-main">
+      <button class="sidebar-reopen" type="button" data-sidebar-toggle="open" aria-controls="app-side" hidden>메뉴 열기</button>
+      <header class="site-header">
+        <div class="wrap">
+          <a class="brand" href="../index.html">
+            <strong>Penbell Tech Note</strong>
+            <span>기술 기록과 프로토타입</span>
+          </a>
+          <div class="header-actions">
+            <nav>
+              <a href="../index.html">홈</a>
+              <a href="../blog/index.html">블로그</a>
+              <a href="../assignments/index.html" aria-current="page">과제</a>
+              <a href="../poc/index.html">POC</a>
+            </nav>
+            <button class="theme-toggle" type="button" data-theme-toggle>다크 모드</button>
+          </div>
+        </div>
+      </header>
+      <main class="wrap blog-main">
+      <article class="post">
+        <span class="badge">과제</span>
+        <p class="meta">2026-04-09 ~ 2026-12-23 · 노상록, 호중, 찬형, 문종, 희승</p>
+        <h1>공고·RFP 정리</h1>
+        <h2>논의 요약</h2>
+        <ul><li>요거는 RAMS의 메뉴 중 하나가 되겠죠..</li><li>1월이 오기전에 RAMS를 개편을 해놧었어야 했는데ㅠㅠ</li><li>아뇨 일단 각개전투로 개발해서 나중에 &quot;합쳐줘&quot; 하면 됩니다!</li><li>제가 올려놨던 초안에선 요정도? 에 해당하겠네요</li><li>관련된 아이디어 등은 저 이슈에 코멘트 남겨두고 나중에 한번씩 취합, 정리하면 좋겠습니다~</li><li>[\[KEIT\] 2027년도 사고유형학습기반AI제조안전기술개발사업 신규 기획대상과제 인터넷공시](https://rnd-catalog-2027.workspace-271207.chatgpt.site/keit-manufacturing-safety.html) 어제 KEIT SROME 에 추가된 신규 과제인데 공고 링크와 첨부파일 (구글 드라이브에 아카이브) 주고 동일한 폼으로 카달로그 만들어두라고 시켜봤습니다 @hojung 비슷한가요</li></ul>
+        <h2>공유된 링크</h2><ul><li><a href="https://www.kisa.or.kr/401/form?postSeq=3626&amp;lang_type=KO">https://www.kisa.or.kr/401/form?postSeq=3626&amp;lang_type=KO</a></li><li><a href="https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveRndPlnnDtlView.do?pageIndex=1&amp;sbjtPlnnAncmId=000971&amp;prgmId=XPG201010000&amp;searchItem=title&amp;searchItemContent=2027%EB%85%84%EB%8F%84+%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0&amp;searchDmndYear=&amp;searchRcptStDt=&amp;searchRcptEdDt=&amp;rcveSe=01">https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveRndPlnnDtlView.do?pageIndex=1&amp;sbjtPlnnAncmId=000971&amp;prgmId=XPG201010000&amp;searchItem=title&amp;searchItemContent=2027%EB%85%84%EB%8F%84+%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0&amp;searchDmndYear=&amp;searchRcptStDt=&amp;searchRcptEdDt=&amp;rcveSe=01</a></li><li><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122608">https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122608</a></li><li><a href="https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=021975&amp;ancmPrg=ancmPre">https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=021975&amp;ancmPrg=ancmPre</a></li><li><a href="https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1269672&amp;flag=rndList">https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1269672&amp;flag=rndList</a></li><li><a href="https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1269018&amp;flag=rndList">https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1269018&amp;flag=rndList</a></li><li><a href="https://www.nipa.kr/home/2-2/16852">https://www.nipa.kr/home/2-2/16852</a></li><li><a href="https://n.news.naver.com/mnews/article/138/0002234164">https://n.news.naver.com/mnews/article/138/0002234164</a></li></ul>
+        <h2>대화 기록</h2>
+        <div class="thread-list"><article class="thread-item">
+        <div class="meta">2026-04-09 · 노상록</div>
+        <p>박과장께서 관리 시트 만들고 관리하셔야 할 내용입니다. <br />- 아래 - <br />1. 연구과제 기획 <br /> - 전담기관 별, 과제 공고 모니터링 시트 관리 <br /> - 전담기관 별, 과제 공고 모니터링 (에이전트 개발@수행파트 지원) <br /> - 협력 파트너 사전기획 <br />  ㄴ 전담기관 PD, 협력 파트너 기관, 협력대학 네트워크 <br />  ㄴ AI포럼, 세미나 참여 <br />  ㄴ 과제 기획위원, 수요조사 참여 및 과제 평가위원 참여 <br /><br />2. 연구과제 제안/수행 관리 시트 <br /> - 제안/수행 과제 리스트 관리 (중복 방지) <br /> - 연구원 참여과제 관리 (중복 방지) <br /> - 참여 연구원, 인건비 관리 (보안관리) <br />  ㄴ (급여정보 포함) 별도 관리 <br /> - 과제별 연구비 계획 &amp; 집행 관리 <br /><br />3. RMS 시스템 셋팅 <br /> - 참여 연구원 관리 <br />  ㄴ (급여정보 포함) 별도 관리 <br /> - 제안/수행 관리 관리 <br /> - 연구개발비 계획/집행 관리 <br /><br />4. 연구과제 자산 관리 <br /> - 연구비 활용 장비 관리 <br /> - 논문, 특허, 소프트웨어 등록, 인증 관리 <br /> - 개발 산출물 관리 (커뮤니티 활용) <br />  ㄴ 구글 스토리지 / NAS 스토리지 정책 마련 (내부 ) <br />5. 연구 성과 관리 <br /> - 과제 연계 매출관리 <br /> - 홍보기사 <br /> - 홈페이지 내용 <br />6. 연구노트 관리 <br />7. 기술료 관리 <br />8. 시스원 규정 마련 <br /> - 연구과제 절차에 대한 전결규정 마련 <br /> - 연구개발비 집행에 따른 ERP(Ksystem) 전표 계정과목 관리 <br /> - 회의비 집행 규정 <br /> - 출장 규정 <br /></p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-10 · 호중</div>
+        <p>**의료 도메인쪽 공고 확인 대상**<br /> - 보건복지부<br /> - 범부처 의료기기 사업단<br /> - 한국 연구재단 (작은 규모 사업)<br /> - 식약처 <br /><br />**병원의 경우 대부분 학교를 끼고 있고, 과제는 각 교수들이 수행하는 방식  (학교와 구조가 비슷)**<br /></p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-17 · 찬형</div>
+        <p>##### [KISA 한국인터넷진흥원&gt;알림마당&gt;공지사항&gt;상세보기 - &quot;2026년 국가 망 보안체계(N2SF) 도입 지원사업 모집 공고(~4.27.(월) 14:00)&quot; ](https://www.kisa.or.kr/401/form?postSeq=3626&amp;lang_type=KO)<br /><br />###### ②업무 환경에서 생성형 AI 활용<br /><br />| 구분 | 내용 |<br />| :--- | :--- |<br />| **사 업 명** | 2026년 국가 망 보안체계(N2SF) 도입 지원사업 |<br />| **사업목적** | 국가·공공기관 업무망-인터넷망 간 보안체계(N2SF) 도입 지원 |<br />| **지원규모** | 총 45억 원 (7.5억 원 × 6개 과제) ※ 매칭펀드 방식 |<br />| **사업기간** | 협약체결일 ~** 26년 12월 11일 (약 8개월)** |<br />| **지원대상** | 수요기관(국가·공공기관) 및 공급기업(국내 보안기업 컨소시엄) |<br />| **사업내용** | N2SF 보안 가이드라인 기반 정보서비스 모델 도입 지원 |<br /><br />---<br /><br />- 주관 : (주)큐빅 <br />- 참여 : 시큐어원, 시스원  // ***계열사 참여 확인 必***<br />- 수요 : 제주국제자유도시개발센터(JDC)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-22 · 문종</div>
+        <p>[수요조사 | R&amp;D 공고 | 수행](https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveRndPlnnDtlView.do?pageIndex=1&amp;sbjtPlnnAncmId=000971&amp;prgmId=XPG201010000&amp;searchItem=title&amp;searchItemContent=2027%EB%85%84%EB%8F%84+%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0&amp;searchDmndYear=&amp;searchRcptStDt=&amp;searchRcptEdDt=&amp;rcveSe=01)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-22 · 문종</div>
+        <p>조희선 박사님이 공유해주셨습니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-10 · 찬형</div>
+        <p>[기업마당&gt;정책정보&gt;지원사업 공고](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122608)<br /><br />[사업공고-상세 &lt; 사업공고&lt;범부처통합연구지원시스템(IRIS)](https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=021975&amp;ancmPrg=ancmPre)<br /><br />2026년도 제2차 바이오헬스분야 연구개발사업 신규지원 대상과제 통합 공고</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-10 · 문종</div>
+        <p>사업설명회는 이미 지난주에 했군요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-10 · 노상록</div>
+        <p>금일, 5시에 6월 과제 제안 방향에 대해서 내부 논의를 했으면 합니다. <br />**  6월 제안 2개 과제 선별의 건 (경쟁력 있게 제안 가능한 과제 순)<br /></p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-10 · 문종</div>
+        <p>https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1269672&amp;flag=rndList</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-06-10 · 문종</div>
+        <p>https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1269018&amp;flag=rndList</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 희승</div>
+        <p>nipa 과제 신규 공고입니다. (전국민 ai서비스 보편적 활용 지원 사업)<br />https://www.nipa.kr/home/2-2/16852<br />독파모처럼 gpu를 현물로 지원해주는 과제입니다. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 호중</div>
+        <p>https://n.news.naver.com/mnews/article/138/0002234164<br />와이즈넛도.. 검토중.. 이라고 나오네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 문종</div>
+        <p>https://www.yna.co.kr/view/AKR20260714082200017?input=1195m<br />여기에는 LG유플러스는 사업참여를 확정했다고 나오네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 호중</div>
+        <p>사실 이 정도 사업은 와이즈넛이 참여할 만큼 만만한 사업이 아니죠 ㅎ</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 노상록</div>
+        <p>공고문, 제출 양식 살펴봤는데요. 와이즈넛에서 제출 못하겠네요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 노상록</div>
+        <p>매칭 현금부담금이 8백5십만원/월, 1억원/년 인데, 무료 국민 AI챗봇 서비스 개발 운영을 경영진에서 의사결정 불가 ㅎ</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 호중</div>
+        <p>딜레마군요... 챗봇 대표기업이라고 해 왔는데.. 이걸 못하다니... 주가 방어에 100억은 써도... 이건 못쓴다니...</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 찬형</div>
+        <p>&quot;B2C 타겟이라 우리와 성격이 안 맞다&quot; 라고 하지 않을까요 <br />실제기도 한</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 호중</div>
+        <p>모두의 AI 100년치 돈을 한달만에 날려버린...</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 호중</div>
+        <p>그냥 능력이 없는 것 같긴 하지만...<br /></p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 노상록</div>
+        <p>어째든, 올 하반기부터 2030년까지 독파모기반 대국민 AI에이전트 서비스가 출시될 거고, 누가 선정이 되든<br />내용을 보면 검색부터 예약/결제까지 이루어지는 기능, 그리고 특화 AI에이전트를 추가로 붙이는 요구가 있는데요. <br />우리는 대국민 AI 에이전트에 쉽게 붙이는 방법을 고민하고 있으면 좋겠다는 생각이 들어요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 노상록</div>
+        <p>예를 들어서 RAMS를 좀 더 확장해서 대국민 지원사업을 맞춤형으로 찾아서 지원서까지 작성해주는 서비스 ㅎㅎ <br />우리는꺼는 유료죠 ㅋ</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 노상록</div>
+        <p>대국민 AI에이전트는 연결파이프 라인 까지 ㅎ</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 호중</div>
+        <p>음.. 모두의 AI 챗봇과 연동한 멀티 agent 기반 서비스를...</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 노상록</div>
+        <p>어떻게 해야 우리 Agent가 쉽게 붙는 장점이 될지는 권부장님이 알려주세요 ㅎ</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 호중</div>
+        <p>AX ONE에서 멀티 Agent기반 서비스를 만들고, 모두의 AI에서 사용할 수 있도록 tool이나 연동 I/F를 제공.. ? 정도 생각이 드네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 노상록</div>
+        <p>선정된 업체에서는 특화 AI에이전트 엄청 찾게 될 거 같습니다. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-15 · 노상록</div>
+        <p>지피티 의견 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-16 · 문종</div>
+        <p>김용환 소장님이 해외 출장중이시라 간략히 통화한 내용 정리 드립니다. 성창사에서 앞선과제 수행을 진행했고 후속 점프업과제로 8월에 공고된다고 합니다. 기존연구에 멀티모달 ai agent로 확장하는 과제이고 이전 과제내용은 차주에 정리해서 전달받기로했습니다 첨부 내용 참고 부탁드립니다</p>
+        <p class="muted">첨부: 중소제조 특화 Multi AI Agent 개발(R&amp;D지원) 사업 설명자료_20260716-1.pdf</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-16 · 호중 · 답글</div>
+        <p>중소기업 조건이 문제겠네요</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-16 · 문종 · 답글</div>
+        <p>저도 지금 좀 살펴봤는데 중견기업은 위탁으로만 참여가능하군요</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-16 · 노상록 · 답글</div>
+        <p>참여여부, 참여방안 고민해보시죠 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-29 · 호중</div>
+        <p>AX ONE의 영역이 딱 여기네요</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-29 · 노상록 · 답글</div>
+        <p>오케스트레이션은 기존에도 있는 개념인데, 우리 AX ONE개념인 찍어내는 팩토리 개념을 플래그쉽 프로젝트에서 요구하면 안되는 거? 아닌가 싶어요</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-29 · 노상록 · 답글</div>
+        <p>그냥, 오케스트레이션 레이어가 포함된 도메인 특화 AI 에이전트 서비스 개발 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-29 · 노상록 · 답글</div>
+        <p>요렇게 RFP가 나와야 하지 않나 싶어요. <br />어제 조찬모임에서도 저는 그렇게 요청? 했구요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-29 · 호중 · 답글</div>
+        <p>네 뭐 용어야..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-29 · 찬형</div>
+        <p>[6배 폭리 암표와 전쟁…얼굴 다 대조했다, 장범준 블록체인 티켓 | 중앙일보](https://www.joongang.co.kr/article/25229916)<br /><br />24년 2월 기사네요 <br /><br />NFT 티켓</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-29 · 문종</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: ★(공고)_2022년도_스마트_제조혁신_기술개발사업_시행계획_공고(수정).hwp, [붙임2] 중소제조 특화 Multi AI Agent 개발(PoC 시범연구) 세부 지원내용.hwp</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-29 · 문종 · 답글</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: 중소제조 특화 Multi AI Agent 개발(R&amp;D지원) 사업 설명자료_20260716.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-29 · 문종</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: 중소제조 특화 Multi AI Agent 개발(R&amp;D지원) 사업 설명자료_20260716.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-29 · 문종</div>
+        <p>https://www.nipa.kr/home/bsnsAll/1/nttDetail?tab=3&amp;bbsNo=4&amp;bsnsDtlsIemNo=872&amp;nttNo=16588</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-29 · 문종</div>
+        <p>https://www.nipa.kr/home/2-2/16581</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-30 · 노상록</div>
+        <p>중기청 멀티에이전트 과제관련 자료도 한 곳에 모아주세요 <br />(22년 제조혁신과제 최종보고서, 22년 제조혁신과제 공고, 26년 멀티에이전트 사전 공고) </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-30 · 노상록</div>
+        <p>최종보고서는 메일이나 매터모스트에서 못 찾겠어요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-30 · 찬형 · 답글</div>
+        <p>[:gdrive: 1\. (RS-2022-00140460) 최종보고서 (제출본).hwpx](https://drive.google.com/open?id=1dfPb02IV3bts0j3K6-GbFWsb1Fcp5Xqf&amp;usp=drive_copy)<br /><br />요거 같습니다 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-30 · 노상록 · 답글</div>
+        <p>넵 고맙습니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-04 · 찬형</div>
+        <p>KEIT 2027년도 글로벌**탄소규제대응**수요연계형기술개발사업 기술수요조사 공고 8.4~18<br /><br />https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveRndPlnnDtlView.do?prgmId=XPG201010000&amp;sbjtPlnnAncmId=000988<br /><br />---<br /></p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-05 · 희승</div>
+        <p>KEIT AI응용제품 신속상용화 지원사업 2차 공고가 나왔습니다. <br />총 9개 과제 선정이며, 타입1은 12개월, 타입2는 16개월입니다. 정리해놓고 구글드라이브 만들어서 공유드리겠습니다. 링크는 먼저 보내드립니다. <br />https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveTaskAnncmInfoView.do?pageIndex=&amp;ancmId=I23398&amp;bsnsYy=2026&amp;prgmId=XPG201040000&amp;srchGubun=&amp;srchKwd=&amp;startDate=&amp;endDate=&amp;rcveStatus=all </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-05 · 희승</div>
+        <p>@sangrok 이사님, 전표 입력해주신거 https://docs.google.com/spreadsheets/d/1asyekM6SCgxFE6tZ7yiYG-HT2sK--r0DO2Osk-Xi8BM/edit?pli=1&amp;gid=1551356705#gid=1551356705 여기 시트에도 입력 부탁드립니다. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-05 · 찬형</div>
+        <p>신속상용화 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-05 · 노상록</div>
+        <p>아이마켓코리아라는 곳이 있네요<br />다양한 기업에게 pc, 프린터, it제품까지 다양한 제품을 유통하는 곳인데요.<br />여기를 '공급관리 에이전트시스템'을 유통하게 하면 어떨까요? https://www.imarketkorea.com/businessarea/specialtydistribution/</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-05 · 호중</div>
+        <p>여기는 그냥 MRO업체 아니었나요? 흠..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-05 · 호중</div>
+        <p>아 좀 다르군요..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-05 · 노상록</div>
+        <p>서브원하고 같이 GPT가 추천해주는 곳인디 ㅎㅎ <br /></p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-07 · 호중</div>
+        <p>KEIT AI응용제품 신속상용화 지원사업 2차 공고- KETI 조수형<br />https://app.notion.com/p/KEIT-AI-2-3b5043cbf9d08080bc07c174726066a0?v=318043cbf9d081c7a203000c44a3adc8&amp;source=copy_link</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-07 · 호중</div>
+        <p>https://www.coreinfotec.co.kr/sub/sub04.html</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-07 · 노상록</div>
+        <p>https://www.emropartner.co.kr/</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-07 · 노상록</div>
+        <p>A3 대표께서 보내온 내용입니다. <br />-아래-<br />산자부 과제인데, 아직 공고 전 입니다.<br />8월말 공우, 12월 전 확정, 내년부터 실행 예정인데, 시스온이 주관으로 참여하면 좋을 듯 합니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-07 · 호중</div>
+        <p>또주....</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-07 · 호중</div>
+        <p>요 내용 좀 어려운 주제인데요.. 글쎄요..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-07 · 호중</div>
+        <p>예를 들어 비전 모델이면, 이런것도 해결 해야 하고요...<br />[샌프란시스코 시위대, 라바콘으로 자율주행차 무력화 &gt; 하드웨어 뉴스 | 퀘이사존 QUASARZONE](https://quasarzone.com/bbs/qn_hardware/views/1508092)</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-13 · 노상록 · 답글</div>
+        <p>시스원은 이 정도 가능하다고 회신하려고 하는데요<br />의견 주세요 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-14 · 찬형 · 답글</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-14 · 찬형</div>
+        <p>##### [KHIDI] 2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 공고 안내 #공고 #드라이브<br /><br />- 공고 예정 안내 : 한국보건산업진흥원(KHIDI) &gt; 보건의료기술종합정보시스템 HT Dream <br />  - &lt;https://www.htdream.kr/main/pubAmt/addPubAmtView2.do?pbanId=8926&gt;<br /><br />-  [:gdrive: 2026.1014@\[KHIDI\]지역거점 AX](https://drive.google.com/open?id=11-lW9f_nyJDWGcEVeDUg8tFpnfAOltA2&amp;usp=drive_copy)<br />  - ✅ RPF : [(KH-B-3-3) RAG·LLM 기반 소아 신체·정서·발화 통합 임상의사결정지원(CDSS) 플랫폼 개발20261006.pdf](https://drive.google.com/open?id=1CXDnhuY2LWJt1VoYQDzgLX4H4dpFIkEX&amp;usp=drive_copy)<br /><br />---<br /><br />###### 참고 <br /><br />- [:notion: 클라우드 사업부 과제 제안 협력 미팅 (2026/10/14)](https://app.notion.com/p/2026-10-14-3f7043cbf9d0806fa5ecf994e12acf02?source=copy_link) #회의록<br />- 📰 [대구 5개 대학병원, 제5기 상급종합병원 선정 24.01 ~ 26.12 ](https://www.idaegu.co.kr/news/articleView.html?idxno=444723)<br />- [을지대학교 빅데이터의료융합학과 &gt; 강민수 교수 연구실](https://app.rndcircle.io/lab/f2208ebd-1f74-47ff-ac2c-b616ab2fab8f)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-10-14 · 호중 · 답글</div>
+        <p>요거 링크가 제대로 안 걸리네요</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-10-14 · 노상록 · 답글</div>
+        <p>https://www.kbmaeil.com/article/20250707500110</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-10-14 · 노상록 · 답글</div>
+        <p>오늘 소개중에서, 뉴다이브 가 안껴있으면 나가리 같은데요 ㅎ</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-10-14 · 호중 · 답글</div>
+        <p>지방 사업들은 토호들 밑에 안 들어가면 어렵겠네요 ㅎ</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-10-14 · 노상록 · 답글</div>
+        <p>지피티가 컨소시엄 구성해줬습니다 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-10-14 · 찬형 · 답글</div>
+        <p>그러네요 뉴다이브 ㄷㄷ </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-14 · 문종</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: 소아재활_AI_정부과제_핵심_요약.mp4</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-14 · 문종</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: 소아_발달_통합_AI_플랫폼_수주_전략.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-14 · 문종</div>
+        <p>notebook lm이 예전보다 좀 나아진듯도 하네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-14 · 노상록</div>
+        <p>알앤디써클에서 등록해두는 걸까요? 본인이?</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-14 · 노상록</div>
+        <p>https://app.rndcircle.io/lab/45533f18-8421-48c5-89a7-a8430b8aaf64</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-14 · 호중</div>
+        <p>요거는 자동으로 수집하는걸로 알고 있습니다만..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-14 · 호중</div>
+        <p>https://kjaijams.wixsite.com/miic/about-5</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-14 · 호중</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-28 · 희승</div>
+        <p>@sangrok <br />https://docs.google.com/spreadsheets/d/1u403Eq9_CShMeP84ss6VzYNW9OneYQVG/edit?pli=1&amp;gid=420162710#gid=420162710<br />3차 기계장비기술개발사업 구글시트 업로드했고, 드라이브 만들어서 RFP랑 공고문 넣어놨습니다. <br /> &gt; 제출: 11/20</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-10-28 · 문종</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-19 · 노상록</div>
+        <p>다음에 공고 뜨면 추천드려야 겠네요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-01 · 희승</div>
+        <p>https://drive.google.com/drive/folders/1QV9XHYvCdWrIt1mzUbgyM-4E9z747AhQ?usp=drive_link<br /><br />8개 분야 RFP 모두 저장해놨습니다. (항공, 양자 등 해당 없는 것들은 제외했습니다)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-03 · 희승</div>
+        <p>2027년 R&amp;D써클 추천 국책과제<br />1. AI 반도체 특화 클라우드 개발 (IITP)<br />  &gt; 2026년 기준 1개 과제  (26.4월 공고)<br />  &gt; 2027년 AI반도체 분야 관련 6개 RFP<br /><br />2. GPU 클러스터 기반 기술개발 (IITP)<br />  &gt; 2026년 기준 2개 과제 (아크릴, keti선정)<br /><br />3. 소프트웨어 컴퓨팅 원천기술 개발 (IITP)<br />  &gt; 2027년 3개 과제 예정<br />  &gt; RFP아직 미공고</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 찬형 · 답글</div>
+        <p>1번 26년도 사업은 이거였나요 <br /><br />1. ETRI + 모빌린트?<br />2. KETI + 퓨리오사?<br />3. 하이퍼엑셀<br /><br />이 선정됐네요 <br /><br />IRIS 2026년도 AI반도체를 활용한 K-클라우드기술개발사업 신규지원 대상과제 공고<br />https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=019748&amp;ancmPrg=ancmIng</p>
+        <p class="muted">첨부: image.png, image.png, image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 희승 · 답글</div>
+        <p>네 이 사업 맞습니다. 1개의 RFP에 3개 기관 선발이네요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 희승 · 답글</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 찬형 · 답글</div>
+        <p>ETRI 판이군요</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 노상록 · 답글</div>
+        <p>27년도 AI반도체 분야 6개 RFP는 예고된 건가요? </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 희승 · 답글</div>
+        <p>네 이번 IITP사전공고에 올라온 과제들입니다. 드라이브에 아카이빙 해놨습니다.</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 노상록 · 답글</div>
+        <p>거기에 6개가 들어 있는거군요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 찬형 · 답글</div>
+        <p>```powershell<br />\\soaxnas\soaxconv\자료실\기타-협력사 회사,제품,업무 소개 자료\2026.11.27@[RnDCircle]컨설턴팅<br />```<br /><br />@sangrok </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-03 · 문종</div>
+        <p>@sangrok 이사님, IITP 인터넷공시 수요기업으로 들어갈만한 항목 내용 정리한자료 로컬에 띄워놔서 URL 공유드립니다 <br />http://192.168.219.55:15100/<br /><br />우선 수요기업에 맞지 않는 과제들을 먼저 제외하고 후보대상들은 내일 세부적으로 살펴보면서 같이 리뷰하면 좋을듯 합니다<br /><br />후보로 올린대상을은 01.비즈니스분석 1.3 주요비즈니스 관점을 기반으로 정리하였는데. 실제 RFP 내용을 들여다보면 적용 도메인부분들에 대해 논의가필요한 경우도 있어서 해당 항목들은 논의해서 정리하겠습니다<br /><br />03 세부과제 적합도에서 RFP원본누르면 공고 가져온 내용 볼수 있게 구성해 놓았습니다</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 문종 · 답글</div>
+        <p>@channel IITP 및 피지컬AI 과제 리뷰는 내일(금) 오후 3시에 진행하겠습니다</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 노상록 · 답글</div>
+        <p>박과장님, <br />정리해주신 1번 2027년 AI반도체 분야 관련 6개 RFP가 RnD써클이 이야기한 과제와 다른거 같아요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 노상록 · 답글</div>
+        <p>RnD써클이 이야기한 첫번째 '과기정통부 AI반도체를 활용한 K-클라우드 기술 개발' 사업 캡쳐 내용이구요. <br />내일 한번 같이 이야기하시지요 </p>
+        <p class="muted">첨부: image.png, image.png, image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 노상록 · 답글</div>
+        <p>박과장께서 확인하신 2027년 AI반도체 분야 관련 RFP 는 3번 (소프트웨어 컴퓨팅 원천기술 개발) 인거 같아요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 노상록 · 답글</div>
+        <p>대상 사업 (3가지)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 희승 · 답글</div>
+        <p>네. 알앤디 써클에서 추천한 사업은 작년도 IITP 사업이 맞습니다. 그런데 추천해준 사업 정보는 확인되는 것이 없고, 27년 IITP에 사전공시된 과제 사업 중 AI반도체 분야가 비슷한 사업이라서 위와같이 말씀드린것입니다. </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 노상록 · 답글</div>
+        <p>네, 내일 리뷰하시죠 <br />AI반도체 특화 클라우드 개발 사업은 아직 정보가 없군요 <br />RnD써클은 다른 경로로 27년도에 1개 정도 나온다고 알고 있는거구요<br />(혹은, 우리에게 꽝 팔려고 나온다고 하는걸지도 ㅋ )</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 노상록 · 답글</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: 과기정통부 AI반도체를 활용한 K-클라우드 기술개발.docx</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 찬형 · 답글</div>
+        <p>1. 24.06 해당 사업 예타 통과 보도자료네요  https://www.korea.kr/docViewer/skin/doc.html?fn=3b6cc5a1b7cdbf34be722eaeefe4dc17&amp;rs=/docViewer/result/2024.06/26/3b6cc5a1b7cdbf34be722eaeefe4dc17<br /><br />2. 22.12 해당 사업 추진 방안 https://www.msit.go.kr/bbs/view.do?sCode=user&amp;mId=113&amp;mPid=238&amp;bbsSeqNo=94&amp;nttSeqNo=3182493<br /><br />3. 25.05 관련 보도 https://www.korea.kr/news/policyNewsView.do?newsId=148942944<br /><br />4. 26.11 오픈K클라우드 -  과학기술정보통신부가 추진하는 K-클라우드 기술개발 사업의 일환으로 한국전자통신연구원(ETRI)이 운영하는 산·학·연 기술 협력 커뮤니티.. https://zdnet.co.kr/view/?no=20261110151400</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-03 · 노상록 · 답글</div>
+        <p>(RnD써클 계산법) 27년도 예산을 기반으로 계속과제 5개 예산을 빼고 나니 신규 1개가 나온거네요 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-09 · 찬형</div>
+        <p>##### #SROME #KEIT #공고 2027년 신규 기획 과제 [:gdrive: 1.기획제안 &gt; 2027년 &gt; 2026.1209@\[KEIT\] 사전 공고, 인터넷 공시](https://drive.google.com/open?id=11Vb-9pCVBRBzzcPIKqeQbdH1TQJVr1II&amp;usp=drive_copy)<br /><br />&gt; 12월 14일, 22일 마감   <br />&gt; https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveIntrnDsclsLstView.do?rcveSe=02<br /><br />1. [:gdrive: 바이오헬스분야 R&amp;D기획과제](https://drive.google.com/open?id=1rHyK_VIo_dZL_wmIxPzTAQWryv15l_YT&amp;usp=drive_copy)<br />1. [:gdrive: 도시가스 수소혼입 지역실증 및 안전기술 개발사업(R&amp;D)](https://drive.google.com/open?id=1Zp49VP_wxQy7qvogGPRFZPgAsKcPtdhp&amp;usp=drive_copy)<br />1. [:gdrive: 뿌리산업혁신공정장비개발](https://drive.google.com/open?id=18VGFPaDc2liJ70W6AHlUiRLXoqO4cWCo&amp;usp=drive_copy)<br />1. [:gdrive: AI자율해체 통합플랫폼 구축을 통한 희토류](https://drive.google.com/open?id=1NQcwhvGCmx-D3vYEkoGxweTPdfAZSWZ7&amp;usp=drive_copy)<br />1. [:gdrive: 디스플레이\_배터리\_스마트 전자](https://drive.google.com/open?id=1MHeyk81tVjQHyBRvfnPacqyebaWxH6Ri&amp;usp=drive_copy) : ~ 12.22<br />1. [국가 대륙붕 탐사 데이터레이크 및 해양탐사 특화 AI 기반모델 구축사업](https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveIntrnDsclsDtlView.do?sbjtPlnnAncmId=001036)<br />1. [:gdrive: 소재부품기술개발사업](https://drive.google.com/open?id=1FYvjGeVhcbUqAhs_mAA4zDE5WLFMqG-Y&amp;usp=drive_copy) : 12.11~17<br />1. [:gdrive: 디자인산업기술개발사업](https://drive.google.com/open?id=1EETT0-FaG_kj8P_5ZPso99ftYlvHhaVW&amp;usp=drive_copy) : 12.14~20<br />1. [:gdrive: 화학공정 분야 「K-화학산업 대전환 혁신 기술개발사업」](https://drive.google.com/open?id=1l_XYvbrjZLbwyKjeqJpWtU_zdJrdTNsZ&amp;usp=drive_copy) : 12.14~21<br />1. [:gdrive: K-패션산업 글로벌 경쟁력 강화를 위한 수요연계 핵심기술개발사업 신규지원](https://drive.google.com/open?id=1RXnFGkYU2LYETdihpuOQiuY49OZNAm1N&amp;usp=drive_copy)<br />1. [:gdrive: 국산탄소복합재기반 차세대 항공기 대형동체 및 AI지능형 성형제조 기술개발사업 신규지원](https://drive.google.com/open?id=1VoUJyWgOLhqTINaY8PbTkM6-SxI2X8yI&amp;usp=drive_copy)<br />1. [:gdrive: 반도체분야 산업기술 R&amp;D(기간연장)](https://drive.google.com/open?id=1PSBOObZ57W3gS5IHjse0liEZf7iS4wnS&amp;usp=drive_copy)<br />1. [:gdrive: 2027년 미래 판기술 프로젝트 후보 테마](https://drive.google.com/open?id=13DkcSTPYhJIB2fAfCWTIJBV2HQf5g5m8&amp;usp=drive_copy)<br />1. [:gdrive: 글로벌탄소규제대응 수요연계형기술개발사업 신규 기획 과제 인터넷 공시](https://drive.google.com/open?id=1FGqAl-EdzNak6hfimYPk_fkw_xCanUxq&amp;usp=drive_copy)<br />1. [:gdrive: 국내 공급망 확보가 가능한 차세대 바이오매스 섬유소재 개발사업 신규지원](https://drive.google.com/open?id=13oMBYuMpMXNCLLBlmCv10XXSs-HDSIz5&amp;usp=drive_copy)<br />1. [:gdrive: AI산업병목대응 수요주도형 그래핀 전략소재 기술개발사업](https://drive.google.com/open?id=1RSf5kygXls04FP_XkJ7Hi9BfoG2_qYNt&amp;usp=drive_copy)<br />1. [:gdrive: AI활용시멘트제조공정탄소배출저감기술개발 신규](https://drive.google.com/open?id=1AOgAKgbpSrL8VosegwT9Lvxs-U_Ihzxy&amp;usp=drive_copy)<br />1. [:gdrive: 인증지원혁신기반구축사업](https://drive.google.com/open?id=1AdxIn8ya4Lyy6m5ksEXE86gKLQIym-sQ&amp;usp=drive_copy)<br />1. [:gdrive: 사고유형학습기반AI제조안전기술개발사업 신규](https://drive.google.com/open?id=12BITlCdBQAv4GXGe2GuOsCj10FbCDuvT&amp;usp=drive_copy)<br />1. [:gdrive: 제조안전고도화기술개발사업 신규](https://drive.google.com/open?id=1wT-yBFW0xU6yiIu0ODhCs3Wa7z5wTF0e&amp;usp=drive_copy)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-09 · 찬형</div>
+        <p>###### #SROME #KEIT 2027년 소재부품기술개발사업 신규기획과제 공청회 (26/12/14 월 14시, 서소문)<br /><br />~~사전 자료 공유도 없고~~, 저희랑 관련 없어보이지만 일단 공유 드립니다<br /><br />인터넷공시 추가 : https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveIntrnDsclsDtlView.do?sbjtPlnnAncmId=001035</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-10 · 노상록</div>
+        <p>아래 폴더에 어제 사진 넣어 두었습니다. <br />너무 많아서 AI로 정리한 PPT도 공유합니다. <br />\1. 기획제안\2027년\2026.1209@[KEIT] 사전 공고\1209</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-10 · 노상록</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: 2027년_KEIT_신규기획과제_사전공고_설명회_정리_v1.0.pptx</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-14 · 노상록</div>
+        <p>@kimmoonjong 여기 3-4내역(K-수장고 공간 최적화 운영 지능화 기술개발) RFP내용을 확인하시고, 박영충박사에게 제안할 시스원 내용과 역량을 뽑아주세요 </p>
+        <p class="muted">첨부: (261211)K-뮤지엄(9건)(김성진).hwpx</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-14 · 노상록 · 답글</div>
+        <p>아래 제 생각에 꼭 한정할 필요는 없구요. <br />저는 아래 정도가 현실적이지 않을까 싶어요. <br /><br />RFP 읽어보시고 KETI박영충박사 입장에서 컨소시엄에 메리트가 있는 제안 컨셉을 뽑아 주세요. <br /><br />ppt 정리 필요없구요. 텍스트로 정리되면 됩니다. <br />의미가 있으면 논의해서 ppt제안서는 만들면 되구요 <br />- 아래-<br />1. 연구개발 내용 'AI 공간 지능화 시스템 개발 및 실증'에 &lt;시스원 SI-IDC 서버 장비 입출고, IDC 공간 시뮬레이션 실증으로 활용 제안 &gt; <br />2. 통합 실증 3차년도 '상이한 수장환경 적용 및 현장 적용성 검증'에 이 부분의 해석이 가능할지 <br />3. (추진 실증 조건) '실제 수장고와 별도의 독립 공간에 대표 수장환경을 재현한 테스트베드를 통해 디지털트윈 기반 배치와 출납 시나리오 및 세부과제 간 기술 연계 개발 추진'에 해당 해석 적용이 가능할지..<br />4. (연구개발성과물 활용 방안)에 '해외 수장기관 적용을 위한 데이터·인터페이스 확장 가능성을 확보'의 검증 역할 제안 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-14 · 문종</div>
+        <p>@sangrok https://drive.google.com/drive/folders/13w76z_L-rlUTjeZvdVGFiJaVc4dGfoNw<br /><br />중소제조 피지컬 AI 과제 관련자료는 여기에 넣어 놓았습니다</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-14 · 노상록 · 답글</div>
+        <p>3-5내역 사업내용과 같이 읽어보니, siIDC활용안은 좀 억지스럽네요 .. . </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-14 · 문종 · 답글</div>
+        <p>음.. 저도 한번 살펴봤는데 시스원 IDC는 수요기관의 모사체를 활용해야하는 요건도 있고 말씀주신 3-5의 XR기반 체험서비스 연동부분도 있어서 쉽지 않아보입니다...<br /><br />Agent 파트로 보면 `한국어 수장 지식 기반 AI의사결정 · 실행 지원`파트에서 담당자의 자연어 요청을 최적화, 시뮬레이션 실행 조건으로 변환 / 필요한 도구 선택 및 실행 / 대안별 효과, 제약조건 여부 판단 근거 제시 기술<br /><br />위 파트를 AXOne 기반으로 개발해서 적용하는 파트정도 일것 같은데,, 이 부분이 다른컨소에서도 대체가 가능한 부분이라보여서 좀 더 고민해보고 추가로 말씀드리겠습니다</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-14 · 찬형 · 답글</div>
+        <p>오늘 추가로 공지, 수정된 것들까지 저장해뒀습니다 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-14 · 노상록 · 답글</div>
+        <p>이 정도로 정리해봤습니다 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-14 · 노상록 · 답글</div>
+        <p>추가적으로 SI통합 관점에서 AXONE 어필도 할 수 있겠구요. <br />KETI에게도 평가위원관점에서 메리트가 보이게 제안이 필요할 거 같아요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-15 · 찬형</div>
+        <p>[KISA 한국인터넷진흥원&gt;알림마당&gt;공지사항&gt;상세보기](https://www.kisa.or.kr/401/form?postSeq=3815#fnPostAttachDownload)<br /><br />1. [2027년 사이버보안 데이터 확보·공급 지원사업 수행기관 모집 공고(~'27. 1. 4.(월) 14시까지)](https://www.kisa.or.kr/401/form?postSeq=3814&amp;page=1)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-21 · 희승</div>
+        <p>인터넷 공시용 RFP는 아래 경로에 저장해놨습니다. <br />https://drive.google.com/drive/folders/13VNOg9vnck1bErGSJGEHiIGAo5jOTt5M?usp=drive_link</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-21 · 희승</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: [K뮤지엄4-1].hwp</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-21 · 찬형 · 답글</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: [K뮤지엄4-1].pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-21 · 호중</div>
+        <p>이제부터 공고 많이 올라올텐데, rfp 문서들만 쭉 올리면 pdf로 변경해서 조회할 수 있는 내부(또는 외부) 웹사이트 하나 만들어도 좋겠네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-21 · 찬형</div>
+        <p>일단은 제가 hwpx? 는 pdf 로 변환해서 동일 경로에 올려두겠습니다 <br /><br />- hwp 보다 보기 수월함, 사람도 ai 도 <br />- gdrive 경로가 지저분해짐<br /><br />공고나 RPF 보기, 분석도 전부 RAMS 내에 포함시키는 걸로 --&gt; https://github.com/soaxconv/rnd-announcement-monitoring-system/issues/7<br />  - 기능 요구 사항 코멘트 남겨주세요~</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-22 · 호중</div>
+        <p>dots가 뭐 하나 찾아줬는데.. 좀 이상한거긴 하네요..<br />https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128479&amp;utm_source=chatgpt.com</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-22 · 호중 · 답글</div>
+        <p>1월 8일(금) 오후 3시까지 전주 캠틱종합기술원에 방문 제출입니다.<br /><br />수정 공고에 추가된 1-2-6 제조 멀티에이전트 오케스트레이션은 품질·설비 이상 감지부터 원인 분석, 정비·재작업 지시까지 다뤄요. 시스원은 기술공급기업 역할이 맞아 보이지만, 실생산라인과 데이터를 제공할 제조 수요기업이 주관해야 하고, 지정 기술 담당기관과 사전 협의가 필요합니다. 선정되면 공급기업은 과제 종료 전까지 전북에 연구 거점도 마련해야 해요.</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-23 · 호중</div>
+        <p>오늘 공고 내용만 정리해 놨습니다</p>
+        <p class="muted">첨부: 2027_RnD_Industrial_SME_Catalog.html</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-23 · 찬형</div>
+        <p>##### 2027년도 R&amp;D 공고·RFP 통합 카탈로그 #RFP #공고<br /><br />&gt; https://rnd-catalog-2027.workspace-271207.chatgpt.site/<br />&gt; 정부 연구개발사업 공고와 사전공시 자료를 정리하고, 사업·과제별 내용을 탐색합니다.<br /><br /><br />호중부장님이 올리신 2개 html 을 **chatgpt sites 로 호스팅**해뒀습니다</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 찬형 · 답글</div>
+        <p>- 외부망에서도 인증 없이 접근 가능 // 인증 필요한 정보 안들어가게 주의 or 인증 도입 <br /><br />초기 진입점으로 이정도면 충분할것같은데 <br />지난 iitp 인터넷 공시랑 앞으로 뜰 것들도 여기에 추가하면 어떨까요 <br />@hojung @kimmoonjong </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 문종 · 답글</div>
+        <p>요거를 RAMS 개선에 넣을예정이신가요? 아니면 별도 페이지로 운영할려는 계획이신가요?</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 찬형 · 답글</div>
+        <p>rams 에 들어갑니다 나중엔~ </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 찬형 · 답글</div>
+        <p>rams 의 사이트맵 기획 : https://github.com/soaxconv/rnd-announcement-monitoring-system/issues/7</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 호중 · 답글</div>
+        <p>요거는 RAMS의 메뉴 중 하나가 되겠죠..</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 문종 · 답글</div>
+        <p>1월이 오기전에 RAMS를 개편을 해놧었어야 했는데ㅠㅠ </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 찬형 · 답글</div>
+        <p>아뇨 일단 각개전투로 개발해서 나중에 &quot;합쳐줘&quot; 하면 됩니다!</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 호중 · 답글</div>
+        <p>Agent돌려놓고 작업해야죠</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 찬형 · 답글</div>
+        <p>제가 올려놨던 초안에선 <br />요정도? 에 해당하겠네요 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 찬형 · 답글</div>
+        <p>관련된 아이디어 등은 저 이슈에 코멘트 남겨두고 나중에 한번씩 취합, 정리하면 좋겠습니다~</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 찬형 · 답글</div>
+        <p>[\[KEIT\] 2027년도 사고유형학습기반AI제조안전기술개발사업 신규 기획대상과제 인터넷공시](https://rnd-catalog-2027.workspace-271207.chatgpt.site/keit-manufacturing-safety.html)<br /><br />어제 KEIT SROME 에 추가된 신규 과제인데<br />공고 링크와 첨부파일 (구글 드라이브에 아카이브) 주고 <br />동일한 폼으로 카달로그 만들어두라고 시켜봤습니다 @hojung <br /><br />비슷한가요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-23 · 호중 · 답글</div>
+        <p>뭐 살짝 다르긴 한데 지금은 상관 없죠 ㅋ</p>
+        
+      </article></div>
+      </article>
+    </main>
+      <footer class="site-footer">
+        <p class="footer-motto">우주만큼 바다만큼 모래만큼</p>
+      </footer>
+    </div>
+  </div>
+  <script src="../assets/js/site.js?v=20261224c"></script>
+  <script src="../assets/js/catalog.js?v=20261224c"></script>
+  <script src="../assets/js/assignments-data.js?v=20261224c"></script>
+  <script src="../assets/js/blog-nav.js?v=20261224c"></script>
+</body>
+</html>

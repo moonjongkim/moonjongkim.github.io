@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>IITP 에이전틱 AI · Penbell Tech Note</title>
+  <script>
+    (function () {
+      var saved = localStorage.getItem("penbell-tech-note-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      var sidebar = localStorage.getItem("penbell-tech-note-sidebar");
+      document.documentElement.setAttribute("data-sidebar", sidebar === "closed" ? "closed" : "open");
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261224c" />
+</head>
+<body data-root="../">
+  <div class="app-frame">
+    <aside class="app-side" id="app-side">
+      <div class="side-top">
+        <a class="side-brand" href="../index.html">
+          <strong>Penbell Tech Note</strong>
+          <span>기술 기록과 프로토타입</span>
+        </a>
+        <button class="sidebar-toggle" type="button" data-sidebar-toggle="close" aria-controls="app-side">접기</button>
+      </div>
+      <label class="side-search">
+        <span>검색</span>
+        <input id="blog-search" type="search" placeholder="페이지, 문서 내용 검색" autocomplete="off" />
+      </label>
+      <nav id="page-tree" aria-label="페이지 목록"></nav>
+    </aside>
+    <div class="app-main">
+      <button class="sidebar-reopen" type="button" data-sidebar-toggle="open" aria-controls="app-side" hidden>메뉴 열기</button>
+      <header class="site-header">
+        <div class="wrap">
+          <a class="brand" href="../index.html">
+            <strong>Penbell Tech Note</strong>
+            <span>기술 기록과 프로토타입</span>
+          </a>
+          <div class="header-actions">
+            <nav>
+              <a href="../index.html">홈</a>
+              <a href="../blog/index.html">블로그</a>
+              <a href="../assignments/index.html" aria-current="page">과제</a>
+              <a href="../poc/index.html">POC</a>
+            </nav>
+            <button class="theme-toggle" type="button" data-theme-toggle>다크 모드</button>
+          </div>
+        </div>
+      </header>
+      <main class="wrap blog-main">
+      <article class="post">
+        <span class="badge">과제</span>
+        <p class="meta">2026-03-20 ~ 2026-12-21 · 노상록, 희승, 찬형, 문종, 호중</p>
+        <h1>IITP 에이전틱 AI</h1>
+        <h2>논의 요약</h2>
+        <ul><li>참, 석봉법사님께서는 IITP 공고 뜨고 판단하시겠다고 하네요</li><li>시스원 주관, 모비젠 참여, (수요)연세의료원 (모비젠이 데려오기 요청)으로 이 과제가 어떨까 하는 의견입니다. 의견 및 김문종부장은 주관으로 진행하고자 하는 과제를 찍어주세요</li><li>하나도 와 닿지 않네요 ㅎ https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveIntrnDsclsDtlView.do?pageIndex=&amp;sbjtPlnnAncmId=001046&amp;prgmId=XPG201020000&amp;searchItem=title&amp;searchItemContent=&amp;searchDmndYear=&amp;searchRcptStDt=&amp;searchRcptEdDt=&amp;rcveSe=01</li><li>8개 대략 읽어 봤는데.. 제 상상력이 꽝인 듯 ㅎㅎ</li><li>시스원 주관 IITP 과제 선정해 보았습니다 https://docs.google.com/spreadsheets/d/18TpU213nJ1CeILK1X5eXINNzQF_Z80UmSsnoVrag1cY/edit?gid=0#gid=0 말씀주신 AX융합3번과제도 고려해볼만한 과제이지만, 1~4세부로 묶여있어서 컨소구성도 고려해야하는 점도 있고 특화 모델이 우리 실에서 주력으로 할 도메인일까라는 고민도 있어서 지난번에 살펴보았던 인공지능10번과제를 주관으로 제안해보았으면 합니다 우선 과제 RFP를 기반으로 컨소구성하고 수요에 대한 후보를 리스트업 해 보았는데 보시고 편하게 의견 부탁드립니다! 제안시트하고 과제드라이브는 아래 링크에 만들어 놓았습니다 https://docs.google.com/spreadsheets/d/1u403Eq9_CShMeP84ss6VzYNW9OneYQVG/edit?pli=1&amp;gid=107479244#gid=107479244</li><li>https://docs.google.com/spreadsheets/d/18TpU213nJ1CeILK1X5eXINNzQF_Z80UmSsnoVrag1cY/edit?gid=1804779815#gid=1804779815 먼저 과제 RFP별로 개발내용 및 컨소를 구성했습니다. RFP 구성 관련해서 의견 부탁드립니다!</li></ul>
+        <h2>공유된 링크</h2><ul><li><a href="https://docs.google.com/spreadsheets/d/1EUBTVGqPdF3NBY2wR7JCgod7YMnP6tGWo-Sfy0DJVcQ/edit?gid=0#gid=0">https://docs.google.com/spreadsheets/d/1EUBTVGqPdF3NBY2wR7JCgod7YMnP6tGWo-Sfy0DJVcQ/edit?gid=0#gid=0</a></li><li><a href="https://www.notion.so/AX-366043cbf9d080a3b64fe9febe2a930a?source=copy_link">https://www.notion.so/AX-366043cbf9d080a3b64fe9febe2a930a?source=copy_link</a></li><li><a href="https://www.iitp.kr/web/lay1/program/S1T44C51/iris/view.do?id=PBD202600000044&amp;sort=latest&amp;cpage=1&amp;rows=10&amp;keyword=%EA%B5%AD%EB%B0%A9">https://www.iitp.kr/web/lay1/program/S1T44C51/iris/view.do?id=PBD202600000044&amp;sort=latest&amp;cpage=1&amp;rows=10&amp;keyword=%EA%B5%AD%EB%B0%A9</a></li><li><a href="https://drive.google.com/drive/folders/1xEqVmeJRTrrMTLcidE-T_BW-k8I-uDUC">https://drive.google.com/drive/folders/1xEqVmeJRTrrMTLcidE-T_BW-k8I-uDUC</a></li><li><a href="https://www.iitp.kr/web/lay1/program/S1T44C51/iris/view.do?id=DSP2026008&amp;sort=latest&amp;cpage=1&amp;rows=10">https://www.iitp.kr/web/lay1/program/S1T44C51/iris/view.do?id=DSP2026008&amp;sort=latest&amp;cpage=1&amp;rows=10</a></li><li><a href="https://www.hyundaimotorgroup.com/ko/story/CONT0000000000122330">https://www.hyundaimotorgroup.com/ko/story/CONT0000000000122330</a></li><li><a href="https://v.daum.net/v/20260706175408153">https://v.daum.net/v/20260706175408153</a></li><li><a href="https://m.blog.naver.com/PostList.naver?blogId=gics17">https://m.blog.naver.com/PostList.naver?blogId=gics17</a></li></ul>
+        <h2>대화 기록</h2>
+        <div class="thread-list"><article class="thread-item">
+        <div class="meta">2026-03-20 · 노상록</div>
+        <p>IITP과제 (4/27) 일정</p>
+        <p class="muted">첨부: (붙임 1) 2026년도 제1차 실세계 능동행동형 에이전틱AI 기술개발 사업 공고문.hwp, (붙임 2) 신규지원 대상과제 RFP.zip</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-10 · 희승</div>
+        <p>@sangrok 하반기 남은 과제입니다. <br /> IITP: 국방 AX 스프린트 (4월 말 공고 예정, 과제 규모 미정)<br /> KEIT : 3차 바이오헬스분야 연구개발사업 (5월 공고 예정, 과제 규모 미정)<br /> KIAT: 글로벌 산업협력공동연구개발과제 (지원중(~5/29), 19개과제 과제당 20억, 5년 지원)<br />   &gt; 5월 추가 1개 품목지정형으로 공고 예정</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-10 · 희승</div>
+        <p>@hojung @sangrok @kimmoonjong @chanhyeong NAS에 지재권 관리대장, 증빙(출원서 및 등록증) 업로드 해놨습니다. 발표장표 작성 시 사용해주심 됩니다. (등록 4건, 출원 4건)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-10 · 희승</div>
+        <p>@sangrok 시스원 정부과제 제안 현황표입니다. <br />https://docs.google.com/spreadsheets/d/1EUBTVGqPdF3NBY2wR7JCgod7YMnP6tGWo-Sfy0DJVcQ/edit?gid=0#gid=0</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-04-10 · 노상록</div>
+        <p>이렇게 공유했습니다</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-20 · 찬형</div>
+        <p>[:notion: (가칭) AX거점센터 사업](https://www.notion.so/AX-366043cbf9d080a3b64fe9febe2a930a?source=copy_link)<br /><br />일단 여기 기록해두겠습니다! <br /><br />---<br /><br />국방AX 같네요<br /><br />&gt; [[IITP] (연장공고) 2026년 국방AI인재양성사업(군·산·학 협력센터 인프라 구축 및 운영) 신규지원 대상과제 공고](https://www.iitp.kr/web/lay1/program/S1T44C51/iris/view.do?id=PBD202600000044&amp;sort=latest&amp;cpage=1&amp;rows=10&amp;keyword=%EA%B5%AD%EB%B0%A9)<br />&gt; 26-03-30 ~26-04-13<br /></p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-23 · 문종</div>
+        <p>@hojung 부장님, 기업의사 결정 제안서를 기반으로 이번주제에 맞게 기술수요서 초안을 작성해봤는다. <br /><br />기술항목은 피지컬AI-디지털융합(디지털트윈) 파트이고 주제는 `능동행동형 에이전틱 에이전트 트윈` 입니다<br /><br />여기 주제에 맞기 기존 과제를 모티브로 내용 마사지했습니다. 초안 한번 살펴봐주세요!</p>
+        <p class="muted">첨부: 붙임2. (양식) 신규과제 기술수요조사서(인공지능)@능동행동형 에이전텍 에이전트 트윈.hwp, image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-23 · 호중</div>
+        <p>차주 수요일 (7.29) 11시에 에이텍 방문하기로 했습니다</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-23 · 문종 · 답글</div>
+        <p>@hojung https://drive.google.com/drive/folders/1xEqVmeJRTrrMTLcidE-T_BW-k8I-uDUC<br />수요조사 드라이브 링크입니다<br /></p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-23 · 호중 · 답글</div>
+        <p>이게 따로 링크는 없는거죠?</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-23 · 문종 · 답글</div>
+        <p>https://www.iitp.kr/web/lay1/program/S1T44C51/iris/view.do?id=DSP2026008&amp;sort=latest&amp;cpage=1&amp;rows=10</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-23 · 희승</div>
+        <p>7/29(수)<br />시간: 14~16시<br />장소: 파티앤스터디 14인실 (B2141호)</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-07-23 · 노상록 · 답글</div>
+        <p>고맙습니다^</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-07-23 · 문종</div>
+        <p>다음주 화요일에 과제기획 미팅후에 식사는 복리후생비 - 회의비로 결재하겠습니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-03 · 문종</div>
+        <p>KETI 양윤모 박사님이 기술수요조사 초안 보내왔습니다.<br />각자 검토의견주시면 취합해서 의견 회신 드리겠습니다.<br /><br />IITP의 경우 저희는 셀 최적화 / 이미지 기반 검출 2가지 수요조사 형태로 나눠서 초안 작성할 예정입니다</p>
+        <p class="muted">첨부: 기술수요조사서(피지컬AI).hwp, 문화콘텐츠·문화예술(엔터테크)공연장 관람객 입장 효율화 및 혼잡·안전 예측을 위한 디지털트윈 기반 AI 에이전트 개발(양윤모).hwp</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-04 · 문종</div>
+        <p>IITP 수요조사(KEIT+에이텍) 검토할 자료 공유드립니다</p>
+        <p class="muted">첨부: 붙임2. (양식) 신규과제 기술수요조사서(인공지능)@능동행동형 에이전틱 AI 트윈(품질검사).hwp, 붙임2. (양식) 신규과제 기술수요조사서(인공지능)@능동행동형 에이전틱 AI 트윈(ATM 작업 셀 최적화).hwp</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-04 · 찬형 · 답글</div>
+        <p>##### Cellular Manufacturing 디지털 트윈 레퍼런스 <br /><br />- 2023.11 HMGICS 현대자동차 셀 생산 공정 디지털 트윈 <br />  - https://www.hyundaimotorgroup.com/ko/story/CONT0000000000122330<br />  - 2026.07 싱가포르 현대차 셀 생산 채택 https://v.daum.net/v/20260706175408153<br />  - 연관된 필수 기술들 : AMR, AGV 로보틱스 / 5G / ... <br /><br /><br />---<br /><br />##### 관련 갠ㅁ <br /><br />1. [Cellular Manufacturing](https://m.blog.naver.com/PostList.naver?blogId=gics17) → 작업자 중심, 다품종 소량 전자제품 조립 등 <br />    - https://en.wikipedia.org/wiki/Cellular_manufacturing<br /><br />2. FMC, Flexible Manufacturing Cell, Flexible manufacturing system → 로봇 및 자동화 설비 중심, 정밀 기계 가공 공정<br />    - https://en.wikipedia.org/wiki/Flexible_manufacturing_system<br /><br />3. 모듈러 생산 (Modular Production / Unboxed Process) → AMR 로봇 중심, 전기차, 대형 모듈러 제조 공정<br />    - [테슬라 공장의 또 다른 변신, ‘언박스드 프로세스(Unboxed Process)’](https://monthly.chosun.com/news/articleView.html?idxno=21587)<br />    - [테슬라의 새로운 생산방식, 전문가도 ‘갑논을박’](https://www.autoview.co.kr/ko-kr/articles/80221)<br />        &gt; 생산 단계에서 인력이나 설비를 필요한 만큼만 유지해 낭비 요소를 최대한 절감 시키는 것이다. 이를 린 생산(Lean Production)이라고 부르며, 필요한 수요를 적시에 공급하는 JIT(Just in Time)의 기초가 되고 있다. 이 방식이 현재 자동차 제조 방식 중 가장 효율이 뛰어난 것으로 알려졌다.<br /><br /></p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-07 · 문종</div>
+        <p>IITP 능동행동형 트윈 과제 기술수요조사서 입니다</p>
+        <p class="muted">첨부: 붙임2. (양식) 신규과제 기술수요조사서(인공지능)@능동행동형 에이전틱 AI 트윈(품질검사).hwp, 붙임2. (양식) 신규과제 기술수요조사서(인공지능)@능동행동형 에이전틱 AI 트윈(ATM 작업 셀 최적화).hwp</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-07 · 희승</div>
+        <p>iitp수요조사서는 10일 23시59분까지네요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-07 · 노상록 · 답글</div>
+        <p>구글 드라이브에 올려주시고 버전 올라가면 관리해주세요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-07 · 노상록</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png, image.png, image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-10 · 문종</div>
+        <p>[IITP] (표준개발 분야) 정보통신·방송 연구개발사업 수요조사서 2건 제출 완료했습니다<br /><br />최종본은 아래 드라이브에 업로드 해놓았습니다<br />https://drive.google.com/drive/folders/1xEqVmeJRTrrMTLcidE-T_BW-k8I-uDUC</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-10 · 노상록</div>
+        <p>페스티벌 기준 적용 암표방지 수요조사 버전 입니다. </p>
+        <p class="muted">첨부: 문화콘텐츠·문화예술(엔터테크)이동형 스마트 입장관리시스템(노상록)@v4.hwp</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-10 · 노상록 · 답글</div>
+        <p>https://docs.google.com/spreadsheets/d/1Lcq46SYVwBlDRgT5AC_mPI0sT2BeTjEPzkdxmSOYryc/edit?gid=0#gid=0</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-10 · 노상록 · 답글</div>
+        <p>요기에 수요조사 기술명 넣어 주세요</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-11 · 문종 · 답글</div>
+        <p>IITP는 3건 수요조사 제출했습니다</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-11 · 문종</div>
+        <p>2027년도 신규과제 기획 관련 정보 입니다<br />[IITP]<br />- 2027년도 [IITP](표준개발분야) 정보통신·방송 연구개발사업 피지컬 AI 분야 예산이 예정보다 작아서 사업건수가 줄어들 예정<br />- IITP 수요조사건은 연구소장 통해서 PD와 컨텍된 수요조사건만 KETI 센터에서 밀기로 결정(확도 낮음)<br /><br />[KEIT]<br />- 2027년 제조AX분야 산업기술R&amp;D사업 (통칭 암묵지) 사업이 원래 예정보다 많이 나올 예정<br />- 현재 수요조사 건수가 사업수보다 부족한 상황<br />- KETI에서는 각 센터에서 암묵지 과제 수요조사서 제출한 상황 (PD와 컨텍되면 센터담당-시스원 소개받기로 하였음)<br />- 현재 암묵지 관련 수요조사는 성창사와 컨텍하여 작업 중(김문종 담당)<br /><br />[KOCCA]<br />- 2027 문화콘텐츠 다국어 수요조사서 작업중<br />- KETI : 공연장 관람객 입장 효율화 및 혼잡·안전 예측을 위한 디지털트윈 기반 AI 에이전트 개발<br />- 시스원 : 디지털트윈 · 멀티 에이전트 AI 기반 셀배치 최적화 / 품질 검사 기술 개발<br />- 8/21 : 수요조사 제출완료<br />- 2027년 기획 과제 분야 (3가지 사업)<br />  &gt; 1. 박물관 사업<br />  &gt; 2. K-pop 관련<br />  &gt; 3. 미정</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-12 · 문종</div>
+        <p>KOCCA 집중수요조사 기간 안내입니다. 8월 21일까지여서 KETI에서 디지털트윈 기반 스마트 이동형 게이트 수요조사서는 차주까지 작성해서 제출하기로 했습니다<br />IITP에서 작성한 수요조사 2건도 KOCCA에 맞게 수정해서 제출할 예정입니다</p>
+        <p class="muted">첨부: 문체부 신규 연구개발과제 집중 기술 수요조사 안내.jpg</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-08-12 · 문종 · 답글</div>
+        <p>KOCCA 기술수요조사서 초안 공유드립니다. 기존 IITP에서는 제조 현장의 운영 효율화를 위한 기술 개발의 주 목표였다면 문체부 수요조사는 제조 현장의 작업자 중심의 산업문화 개선을 위한 기술 개발로 목표를 변경하고 이에 맞게 배경 및 동향을 새로 조사하였습니다. 연구 개발내용은 IITP와 유사하게 구성되어 있습니다</p>
+        <p class="muted">첨부: 문화콘텐츠·문화예술_제조현장의 작업자 중심 산업문화 혁신을 위한 디지털트윈·멀티 에이전틱 AI 기반 작업공간 지능화 구성 기술 개발(김문종)_v1.hwp</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-08-14 · 문종</div>
+        <p>https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveRndPlnnDtlView.do?pageIndex=&amp;sbjtPlnnAncmId=000992&amp;prgmId=XPG201010000&amp;searchItem=title&amp;searchItemContent=&amp;searchDmndYear=&amp;searchRcptStDt=&amp;searchRcptEdDt=&amp;rcveSe=02<br /><br />KEIT 제조 암묵지 수요조사서 초안 공유드립니다<br /><br />세부사업은 제조암묵지활용AI솔루션개발 - 암묵지기반판단기술개발로 하였습니다. <br /><br />주요사항은 아래와 같습니다<br />제안 기술명 : 제조 품질·설비·공정의 자율의사결정을 위한 제조암묵지 기반 지능형 판단 기술개발<br />기술 개발 내용 : 기존 암묵지 과제 제안내용의 암묵지 데이터를 제조 분야로 일반화 시켜, 품질, 설비, 공정의 영역을 확대하고 Agentic AI 기술을 통해 지능형 판단 기술개발로 확장<br /><br />해당 기술 수요 조사를 위해 성창사, 디밀리언과 같이 수요조자서를 작성하면 좋을듯합니다<br />성창사 : 암묵지 데이터 제공, 설비 및 공정 데이터 제공, 실증 // 제안기관 소속 명장 근무 및 근무 현황 <br />디밀리언 : 제조 AI 레디데이터 수집 및 가공 // 멀티모달 데이터 처리 // 품질·설비·공정 에이전트 개발<br />시스원 : 에이전틱 AI 기반의 지능형 의사결정 기술/플랫폼 개발 // 제품 상용화 및 총괄</p>
+        <p class="muted">첨부: [별첨1-1] (기술수요조사서 양식) 제조암묵지활용AI솔루션기술개발(암묵지판단기술개발)_시스원작성.hwp</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-02 · 노상록</div>
+        <p>IITP 데이터분과 과제기획위원으로 선정되었다고 연락이 왔습니다<br />매주 목요일에 데이터분과 기획반에 참석할 예정입니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-08 · 노상록</div>
+        <p>IITP AI팀 기획반에서 검토 요청을 받은 2개 주제입니다 </p>
+        <p class="muted">첨부: NP-hard 그래프 문제를 위한 실용적인 알고리즘 프레임워크.pdf, 대화 가능하고 자동으로 튜닝하는 DBMS의 개발.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-09-16 · 문종</div>
+        <p>KETI 과제 관련 업데이트 소식입니다<br /><br />과기부 기획위원<br />- 4개 센터가 있는데 2개 센터에서 1명씩 선정 ( 양윤모 박사 센터에는 X )<br />    - 컨텐츠응용연구센터 (3d, XR)<br />    - 네트워크 (통신기반으로 다양한)<br />    - 센터회의 한달에 한번~두번정도 함 (이번달에 기획위원 관련 논의 진행했음)<br /><br />문체부 기획위원 (3명 지원, 박영충 박사님, 센터장 등)<br />- 아직 안나옴<br /><br />*기타. nipa는 과제특성에따라 keti가 참여가 안될수있음<br />- 간접비를 못잡으면 참여가안됨</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-09-17 · 노상록 · 답글</div>
+        <p>KETI의 IITP기획위원 2명 중 한명이 김경원 박사님이었네요. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-18 · 찬형</div>
+        <p>[:notion: IITP 2027 미디어콘텐츠 분야 후보과제 RFP 검토 - SBSi (26/11/18)](https://app.notion.com/p/IITP-2027-RFP-26-11-18-41c043cbf9d080118c5ac56044ac7269?source=copy_link) #회의록 <br /><br />- PoC, 데모 영상@nas - `계정 / Sysoneax!23`<br />  - [1 MasterFlow AI](https://192.168.219.40:5001/d/s/1AkPfDEkFr6SiXAfFuE3xnpQ0mfhSqKX/u5yW4FSNef3VmlJR9WQcGSADKdh6xUZr-KrbgtCXZqg0)<br />- [:tiro: 26.11.18 수 - IITP 2027 미디어콘텐츠 분야 후보 과제 RFP 검토](https://tiro.ooo/s/txvweXJgs8suSXHHjUvo?utm_source=share_link&amp;utm_medium=copy) #티로<br />  - 공용 구글 계정으로 로그인하시면 됩니다 sysoneaxone@gmail.com </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-18 · 호중</div>
+        <p>https://2027.xrcloud.online/<br />과제 2건 소개 사이트, 패스워드 없음<br />https://test.xrcloud.online/<br />https://test2.xrcloud.online/<br />과제 1,2 사이트 패스워드 sysone</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-18 · 찬형</div>
+        <p>#####  2026.01.01 ~ 11.18 기준, 수주 과제 정보 (`KEIT`+`NTIS 일부` 공개분, srome 에 게시된)  <br /><br />- 목록 조회 : http://192.168.219.101:15001/<br />- 수집 통계 : http://192.168.219.101:15001/reports/stats-ALL-20261118-1744<br />  - ⚠️ nipa (정보통신산업진흥원) 은 없습니다  <br />- 26년 선정과제 분석<br />  - http://192.168.219.101:15001/reports/file/insight-2026.html<br /><br />지난번에 문종 부장님이 알려주신 srome 수주 과제 정보 <br />일단 26년도만 긁어왔습니다 <br />KEIT 과제는 공공데이터포탈에도 올라오네요 <br /><br />일단 확인 중인 임시 페이지라, 나중에 RAMS 에 녹이는걸로 ~  </p>
+        <p class="muted">첨부: image.png, image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-19 · 찬형 · 답글</div>
+        <p>http://192.168.219.101:15001/reports/file/insight-2026-internal.html<br /><br />수집한김에 보고서도 만들어보라했습니다</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-19 · 찬형</div>
+        <p>저번에 공유했던 것 같은데 <br /><br />SBS 가 26.04 에 주관기업으로 선정된 <br />[방미통위 디지털미디어이노베이션기술개발(R&amp;D) 사업 &gt; IITP 과제 &gt; 미디어 바이브 편집 기술개발](https://www.ntis.go.kr/project/pjtInfo.do?pjtId=2570000010&amp;pageCode=TH_PJT_PJT_DTL)<br /><br />https://news.sbs.co.kr/news/endPage.do?news_id=N1008542171#close #미디어 #iitp</p>
+        <p class="muted">첨부: image.png, image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-19 · 찬형 · 답글</div>
+        <p>한림대 연구실 &gt; https://mmc.hallym.ac.kr/?p=6559<br /><br />제머나이, 업스테이지, 카이스트, KIST 다들어있네요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-19 · 찬형 · 답글</div>
+        <p>https://news.sbs.co.kr/news/endPage.do?news_id=N1008758215</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-19 · 찬형 · 답글</div>
+        <p>해당 사업 공고 (2026. 1. 5(월) ～ 2026. 2. 12(목), 39일간) : https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=017474&amp;ancmPrg=<br /><br />이 과제 선정된 업체들 다 이번 미디어 경쟁 or 협업 상대라 봐야겠네요 </p>
+        <p class="muted">첨부: image.png, image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-20 · 찬형 · 답글</div>
+        <p>@hojung </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-20 · 노상록</div>
+        <p>IITP 6번 과제 SBS제안용 초안입니다. </p>
+        <p class="muted">첨부: 6번과제_서사보존.미디어제어_제안용@노상록.pptx</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-20 · 노상록</div>
+        <p>IITP 7번 과제 SBS제안용 초안입니다</p>
+        <p class="muted">첨부: 7번과제_연출특성.방송제작_제안용@노상록.pptx</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-01 · 노상록</div>
+        <p>@kimmoonjong 김문종부장님, <br /><br />내일까지, IITP 인터넷 공시에서 시스원 수요가 가능한 과제 후보군 뽑아서 리뷰해주세요 <br />(수요로 참여 내용도 포함해서요, 후보군이니 갯수는 상관없고 전체를 봐주세요) <br /><br />금요일까지는 위에 피지컬AI 과제 중에서 시스원이 주관/참여/수요/협력(파트너 소개 등)으로 구분해서 가능한 내용 검토해서 정리해주시고요.</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-01 · 노상록 · 답글</div>
+        <p>내용은 전체 다 읽어보시고 정리해주세요<br /></p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-03 · 노상록</div>
+        <p>내일 김문종 부장님이 리뷰하시는 IITP (참여/수요) 추가 검토 사업과 TIPA 중소제조기업 피지컬AI사업 를 포함해서 <br />회의 마치면서 첨부 후보 사업 중에서 우선순위를 같이 상의토록 하겠습니다. </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-04 · 찬형</div>
+        <p>유투브 IITP [\[2027 AI·ICT 기술전망 컨퍼런스\] AI 반도체 분야 기술전망 및 R&amp;D 투자 방향](https://www.youtube.com/watch?v=8pThEYQrFM8&amp;list=PLUc4WO9Wi4YA&amp;index=8)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-14 · 문종</div>
+        <p>@channel 내일 오전 9:30에 IITP 과제 2건 기획 논의하려고합니다. 다들 시간 괜찮으신지요.<br /><br />지난번 논의에 이어 각 RFP의 수요/실증 시나리오와 협업할수 있는 항목을 도출해서 자료를 추가했습니다. 관련 자료는 아래 드라이브에도 올려놓았습니다<br />https://drive.google.com/drive/folders/1QV9XHYvCdWrIt1mzUbgyM-4E9z747AhQ<br /><br />인공지능 10번과제의 경우 KIST(김찬수박사님) 통해 컨소구성과 연구 R&amp;R을 좀 더 세분화 할 예정입니다. (기존 AI위험관리와의 접점으로 세부 논의 계획)<br />미디어 5번의 경우 해당컨셉에대해 김영각 부장님과 공유하고, 세부 시나리오와 연구 필요성을 좀 더 구체화 할 예정입니다<br /><br />자료 살펴보시고 여기나 회의때 편하게 피드백 부탁드립니다! </p>
+        <p class="muted">첨부: (2027-인공지능-10)_다단계·다중 자율형 에이전트의 실행 중 복합 위험 탐지 및 선택적 통제 기술 개발.pptx, (2027-방송 콘텐츠-5)_논리 언어 기반 미디어 구성 및 조화 기술 개발.pptx, AXOne_AiWACS_AgentRuntime_SeedDataset_샘플데이터.xlsx</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-14 · 노상록 · 답글</div>
+        <p>IITP과제 제안 검토의 배경을 말씀드리겠습니다. <br />아시다시피 IITP는 시스원 역량으로 컨소시엄을 구성해서 선정될 가능성이 낮습니다. <br />(그럴싸한 역할을 배정해서 구성해봐야 확도가 없습니다. 매번 제안해보아서 다들 아시죠) <br />27년도 제안 방향은 크게 3가지입니다. <br />1. 사전기획/평가 브로커를 통한 제안 <br />2. 시스원 수요기관 역량에 매칭되는 RFP를 찾아서 역량 있는 주관기관/컨소시엄에 제안 <br /> (이는 설사 확률이 낮아도 리소스 관점에서 손해보는게 없음) <br />3. RFP에 핏한 정말 경쟁력 있는 컨소시엄을 자체 구성 <br /></p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-14 · 노상록 · 답글</div>
+        <p>1번은 와이즈넛과 하는 문체부 과제가 그렇구요. <br />IITP과제, 중기부 피지컬AI, 문체부 KETI에 제안하고자 하는 검토는 2번에 해당 합니다. <br /><br />2번에 관점은 평가위원 관점에서 메리트가 있는 내용으로 다수 주관기관에 제안하는 것이므로 <br />이 관점에서 소구점이 명확해야 하구요. <br />지난 번 리뷰도 그렇고 내일 리뷰도 이 부분에 대해서 논의할 예정입니다. <br />그래서, 평가위원 관점의 메리트를 확인하기 위해 10번, 5번 과제는 어떤 컨소시엄이 우세할지도 봐야 합니다. </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-14 · 노상록 · 답글</div>
+        <p>10번 과제의 경우, 시스원의 역할을 연구내용 5번으로 정리하신 거 같은데요. <br />PPT 13페이지 위험사례 유형 9가지에 대해서 실제 300건 이상을 구축을 해야하는 것으로 되어 있고요. <br />시스원 자체 데이터로는 siIDC의 데이터로 구축이 가능한지 검토가 필요해 보입니다. <br />이를 토대로 주관기관(KIST 등)에게 제안해야 의미가 있어 보이구요. <br /><br />수요기관 2곳 이상이어서 어디 추가할 지 고민이네요. <br />강원랜드는 질르고 가는 방법도 있지만 아시는 것 처럼 손소장님을 통해서 타 기관에 제안하기는 어렵다고 봐야 합니다. </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-14 · 노상록 · 답글</div>
+        <p>미디어 5번과제는 ETRI 등 출연연에게 제안을 열어둔 부분이 걸리구요. <br />출연연이 주관으로써 먹을거 같고, 해당 주관을 우리가 찾을 수 있을지와 그 기관에 시스원 센트리가 메리트를 제공할 수 있는지가 살짝 의문입니다. <br /><br /> <br />인공지능10번 과제는 KIST 주관을 확보한다면 김찬수박사님 역량으로 비벼볼 만 하고, <br />우리가 AXONE+siIDC의 데이터 등 수요 데이터 확보가 가능하면 한 꼭지 역량을 더할 수 있을거 같다는 생각은 들고요. </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-15 · 문종</div>
+        <p>금일 논의한 향후 과제별 진행사항 입니다<br /><br />IITP 과제 정리<br />- 인공지능10, 미디어5번 과제 수요 제안서 작성<br />- 각 수요에 필요한 프로세스/데이터/실증환경 구체화<br /><br />중기부 피지컬AI 정리<br />- 사업내역 1,2,4번 과제 진행관련 디밀리언에 제안<br />- 3번과제 스마트제조전문기업 확인<br /><br />문체부 3-4내역 정리<br />- K-수장고 기술연계 및 통합실증 (PM기능) 시스원 역할 가능한지 박영충 박사님과 논의</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-15 · 노상록 · 답글</div>
+        <p>1. 인공지능 10번 <br /> - 수요기관(에이전트 플랫폼기업)으로 모비젠 협업 제안해보겠습니다. (12/16) <br /><br />2. 인공지능 10번, 5번 정리를 목표 일정을 정하시고 추진하시면 좋을거 같아요 (목표 일정 공유해주세요)<br /><br />3. 인공지능 9번, 17번 까지 확장해서 추진해주세요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-15 · 문종 · 답글</div>
+        <p>말씀하신목록이<br />- 인공지능10번<br />- 미디어5번<br />- 인공지능8번<br />- 사이어보안17번<br /><br />이렇게가 맞을까요?<br /><br />모비젠협업은 인공지능 10번으로 제안해보신다는 말씀이시죠?</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-15 · 문종 · 답글</div>
+        <p>제안서 작업은 순차적으로 진행하겠습니다<br />인공지능10, 미디어5 - 12/16까지 수요기업 제안서 형태로 정리<br />-&gt; 인공지능 10번 AIWacs 담당자 통해 데이터 확보하여 제안작업에 추가<br />-&gt; 미디어 5번 sentry 담당자 통해 데이터 확보하여 제안작업에추가<br />-&gt; 12/23일까지 제안서 형태로 통합작업<br />인공지능8, 사이버보안17 - 12/23까지 수요기업 제안서 형태로 정리</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-15 · 노상록 · 답글</div>
+        <p>인공지능 10번의 수요기관(에이전트 플랫폼기업)은 rfp내용으로 제가 전민철팀장과 이야기 나누면 되구요</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-15 · 노상록 · 답글</div>
+        <p>김문종부장은 시스원 데이터 기반으로 정리하시는 일정으로 진행하시면 될 거 같아요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-15 · 노상록 · 답글</div>
+        <p>전민철 팀장과 협업이 되면 거기에 맞는 작업은 정해질거 같구요 </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-16 · 노상록</div>
+        <p>참,<br />석봉법사님께서는 IITP 공고 뜨고 판단하시겠다고 하네요</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-21 · 노상록</div>
+        <p>시스원 주관, 모비젠 참여, (수요)연세의료원 (모비젠이 데려오기 요청)으로 이 과제가 어떨까 하는 의견입니다. <br />의견 및 김문종부장은 주관으로 진행하고자 하는 과제를 찍어주세요 </p>
+        <p class="muted">첨부: 2027_AX융합_03.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-21 · 노상록</div>
+        <p>하나도 와 닿지 않네요 ㅎ<br />https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveIntrnDsclsDtlView.do?pageIndex=&amp;sbjtPlnnAncmId=001046&amp;prgmId=XPG201020000&amp;searchItem=title&amp;searchItemContent=&amp;searchDmndYear=&amp;searchRcptStDt=&amp;searchRcptEdDt=&amp;rcveSe=01</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-21 · 호중</div>
+        <p>문과가 썼나요..</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-21 · 노상록</div>
+        <p>8개 대략 읽어 봤는데.. 제 상상력이 꽝인 듯 ㅎㅎ </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-21 · 문종 · 답글</div>
+        <p>시스원 주관 IITP 과제 선정해 보았습니다<br />https://docs.google.com/spreadsheets/d/18TpU213nJ1CeILK1X5eXINNzQF_Z80UmSsnoVrag1cY/edit?gid=0#gid=0<br /><br />말씀주신 AX융합3번과제도 고려해볼만한 과제이지만, 1~4세부로 묶여있어서 컨소구성도 고려해야하는 점도 있고 특화 모델이 우리 실에서 주력으로 할 도메인일까라는 고민도 있어서 지난번에 살펴보았던 인공지능10번과제를 주관으로 제안해보았으면 합니다<br /><br />우선 과제 RFP를 기반으로 컨소구성하고 수요에 대한 후보를 리스트업 해 보았는데 보시고 편하게 의견 부탁드립니다!<br /><br />제안시트하고 과제드라이브는 아래 링크에 만들어 놓았습니다<br />https://docs.google.com/spreadsheets/d/1u403Eq9_CShMeP84ss6VzYNW9OneYQVG/edit?pli=1&amp;gid=107479244#gid=107479244</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-21 · 문종 · 답글</div>
+        <p>https://docs.google.com/spreadsheets/d/18TpU213nJ1CeILK1X5eXINNzQF_Z80UmSsnoVrag1cY/edit?gid=1804779815#gid=1804779815<br /><br />먼저 과제 RFP별로 개발내용 및 컨소를 구성했습니다. RFP 구성 관련해서 의견 부탁드립니다!</p>
+        
+      </article></div>
+      </article>
+    </main>
+      <footer class="site-footer">
+        <p class="footer-motto">우주만큼 바다만큼 모래만큼</p>
+      </footer>
+    </div>
+  </div>
+  <script src="../assets/js/site.js?v=20261224c"></script>
+  <script src="../assets/js/catalog.js?v=20261224c"></script>
+  <script src="../assets/js/assignments-data.js?v=20261224c"></script>
+  <script src="../assets/js/blog-nav.js?v=20261224c"></script>
+</body>
+</html>

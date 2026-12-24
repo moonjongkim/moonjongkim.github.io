@@ -1,0 +1,33 @@
+name: Sync Mattermost
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/10 * * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Sync Mattermost discussions
+        env:
+          MATTERMOST_TOKEN: ${{ secrets.MATTERMOST_TOKEN }}
+        run: node scripts/sync-mattermost.mjs
+      - name: Commit synced discussions
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assignments assets/js/assignments-data.js
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "Mattermost 과제 검토 채널 논의를 과제별로 반영한다."
+            git push
+          fi

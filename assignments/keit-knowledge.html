@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>KEIT 지식서비스 · Penbell Tech Note</title>
+  <script>
+    (function () {
+      var saved = localStorage.getItem("penbell-tech-note-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      var sidebar = localStorage.getItem("penbell-tech-note-sidebar");
+      document.documentElement.setAttribute("data-sidebar", sidebar === "closed" ? "closed" : "open");
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261224c" />
+</head>
+<body data-root="../">
+  <div class="app-frame">
+    <aside class="app-side" id="app-side">
+      <div class="side-top">
+        <a class="side-brand" href="../index.html">
+          <strong>Penbell Tech Note</strong>
+          <span>기술 기록과 프로토타입</span>
+        </a>
+        <button class="sidebar-toggle" type="button" data-sidebar-toggle="close" aria-controls="app-side">접기</button>
+      </div>
+      <label class="side-search">
+        <span>검색</span>
+        <input id="blog-search" type="search" placeholder="페이지, 문서 내용 검색" autocomplete="off" />
+      </label>
+      <nav id="page-tree" aria-label="페이지 목록"></nav>
+    </aside>
+    <div class="app-main">
+      <button class="sidebar-reopen" type="button" data-sidebar-toggle="open" aria-controls="app-side" hidden>메뉴 열기</button>
+      <header class="site-header">
+        <div class="wrap">
+          <a class="brand" href="../index.html">
+            <strong>Penbell Tech Note</strong>
+            <span>기술 기록과 프로토타입</span>
+          </a>
+          <div class="header-actions">
+            <nav>
+              <a href="../index.html">홈</a>
+              <a href="../blog/index.html">블로그</a>
+              <a href="../assignments/index.html" aria-current="page">과제</a>
+              <a href="../poc/index.html">POC</a>
+            </nav>
+            <button class="theme-toggle" type="button" data-theme-toggle>다크 모드</button>
+          </div>
+        </div>
+      </header>
+      <main class="wrap blog-main">
+      <article class="post">
+        <span class="badge">과제</span>
+        <p class="meta">2026-05-22 ~ 2026-12-16 · 문종, 찬형, 노상록, 희승</p>
+        <h1>KEIT 지식서비스</h1>
+        <h2>논의 요약</h2>
+        <ul><li>AI바우처과제 제품 세부설명자료 초안이 왔습니다. 구글드라이브 공유드립니다. https://drive.google.com/drive/folders/10ay9bTmuhHbEhml5eRaHB_iRxHBsjMk3?usp=drive_link 1. AiWACS DPM 2. AiWACS SNMS 3. CSeye</li><li>초안 보고, 수정해야 할 부분은 저희가 좀 손봐야 할 것 같습니다. AI가 활용된 제품이라는 설명이 부족합니다.</li><li>26.12.16 [KEIT 안내] 2026 지식서비스-엔지니어링R&amp;D 성과확산 기술교류회 저는 뉴스레터로 받았습니다</li><li>IDC사업부에서 고객에게 R&amp;D성과로 기능을 제공하겠다 정도가 있어야 하지 않을까 싶네요</li><li>지식서비스 내년 신규과제 5개 나오고, 1개당 59,000천원입니다. 이따 세부 설명 추가로 들어보겠습니다.</li><li>27년 당해년도가 59,000천원이고 28년부터 년 500,000천원입니다. 개발기간은 42개월, 단계구분없이 추진입니다</li></ul>
+        <h2>공유된 링크</h2><ul><li><a href="https://www.hankyung.com/article/202609077413i">https://www.hankyung.com/article/202609077413i</a></li><li><a href="https://drive.google.com/drive/folders/10ay9bTmuhHbEhml5eRaHB_iRxHBsjMk3?usp=drive_link">https://drive.google.com/drive/folders/10ay9bTmuhHbEhml5eRaHB_iRxHBsjMk3?usp=drive_link</a></li></ul>
+        <h2>대화 기록</h2>
+        <div class="thread-list"><article class="thread-item">
+        <div class="meta">2026-05-22 · 문종</div>
+        <p>5/29 11:30 조희선 박사님 미팅<br />- 31번 지식서비스 기획 들어갈 예정이라고 합니다(확정인 상태는 아님)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-29 · 문종</div>
+        <p>블록체인 기반으로 데이터 보안에 대한 지식서비스 수요조사 기획 필요(?)</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-05-29 · 문종</div>
+        <p>생성형 ai 기반 디지털 트윈 자동생성을 통한 제조 설비의 가상 운영 &amp; 검증 기술 개발 ?</p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-05-29 · 찬형 · 답글</div>
+        <p>|   연번   |   기술분야   |   세부사업   |   내역사업   |   사업개요   |   지원대상분야   |   지원규모   | <br />| --- | --- | --- | --- | --- | --- | --- | --- |<br />|   31   |   지식서비스   |   지식서비스산업기술개발   |   서비스산업융합고도화   |   첨단기술을 활용한 기존 서비스 고도화 및 산업·기술간 융합 서비스 모델 발굴, 新서비스 수요급증에 대응한 서비스 개발 지원   |   산업·기술간 융합 서비스 모델을 발굴하고, AI를 활용한 지식기반의 서비스 핵심기술과 업종별 특화기술 결합을 통한 서비스 고도화와 새로운 개념의 융합 서비스 개발  \* 에듀테크·핀테크·헬스케어·리걸테크·정보보안·에너지/환경·기업의사결정 등   |   총 수행기간 3년 내외, 과제별 연평균지원금액 500백만원 내외   |<br /><br /></p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-04 · 노상록</div>
+        <p>'27년 지식서비스 이라고 합니다 </p>
+        <p class="muted">첨부: ★260909_생활소비재 AI 컨셉페이퍼_15 (국장 수정)_외부.hwpx</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-04 · 노상록</div>
+        <p>컨소구성해오면 밀어주신다고 하네요 </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-11-04 · 찬형 · 답글</div>
+        <p>오늘의 집 <br />적자지만 확장은 계속 하고있네요 <br /><br />https://www.hankyung.com/article/202609077413i</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-04 · 찬형</div>
+        <p>국내 완구 순위</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-11-04 · 찬형</div>
+        <p>(첨부 파일)</p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-02 · 문종</div>
+        <p>2026 지식서비스-엔지니어링 R&amp;D 성과확산 기술교류회<br /><br />ㅇ (일시/장소) ’26.12.16.(수), 13:00~17:30,대한상공회의소(서울)의원회의실<br />ㅇ (주최/주관)산업통상부/한국산업기술기획평가원<br />ㅇ (세션1)과제1단계추진우수성과발표및개발기술공유<br />ㅇ (세션2)엔지니어링분야용역결과발표,지식서비스R&amp;D ‘27년<br />신규과제기획방향및사업평가,성과조사등설명과사업수행자 청렴교육,애로사항청취</p>
+        <p class="muted">첨부: 2026 지식서비스-엔지니어링 R&amp;D 성과확산 기술교류회 참석 안내.pdf, 2026 지식서비스-엔지니어링R&amp;D 성과확산 기술교류회 개최 계획(안) - 안내.pdf</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-02 · 찬형</div>
+        <p>시스원 제품 등록 정보 : @kimmoonjong <br /><br />```powershell<br />\\soaxnas\soaxconv\자료실\문서-시스원 회사,제품,업무 소개 자료\시스원 등록 제품<br />```</p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-02 · 희승</div>
+        <p>AI바우처과제 제품 세부설명자료 초안이 왔습니다. 구글드라이브 공유드립니다. <br />https://drive.google.com/drive/folders/10ay9bTmuhHbEhml5eRaHB_iRxHBsjMk3?usp=drive_link<br />1. AiWACS DPM<br />2. AiWACS SNMS<br />3. CSeye </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-02 · 희승</div>
+        <p>초안 보고, 수정해야 할 부분은 저희가 좀 손봐야 할 것 같습니다. AI가 활용된 제품이라는 설명이 부족합니다. </p>
+        
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-02 · 찬형</div>
+        <p>26.12.16 [KEIT 안내] 2026 지식서비스-엔지니어링R&amp;D 성과확산 기술교류회 <br /><br />저는 뉴스레터로 받았습니다 </p>
+        <p class="muted">첨부: image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-02 · 노상록</div>
+        <p>IDC사업부에서 고객에게 R&amp;D성과로 기능을 제공하겠다 정도가 있어야 하지 않을까 싶네요 </p>
+        <p class="muted">첨부: image.png, image.png</p>
+      </article>
+<article class="thread-item">
+        <div class="meta">2026-12-16 · 희승</div>
+        <p>지식서비스 내년 신규과제 5개 나오고, 1개당 59,000천원입니다. 이따 세부 설명 추가로 들어보겠습니다. </p>
+        
+      </article>
+<article class="thread-item reply">
+        <div class="meta">2026-12-16 · 문종 · 답글</div>
+        <p>27년 당해년도가 59,000천원이고 28년부터 년 500,000천원입니다. 개발기간은 42개월, 단계구분없이 추진입니다</p>
+        
+      </article></div>
+      </article>
+    </main>
+      <footer class="site-footer">
+        <p class="footer-motto">우주만큼 바다만큼 모래만큼</p>
+      </footer>
+    </div>
+  </div>
+  <script src="../assets/js/site.js?v=20261224c"></script>
+  <script src="../assets/js/catalog.js?v=20261224c"></script>
+  <script src="../assets/js/assignments-data.js?v=20261224c"></script>
+  <script src="../assets/js/blog-nav.js?v=20261224c"></script>
+</body>
+</html>

@@ -228,6 +228,10 @@ article.post blockquote {
 article.post table { width: 100%; border-collapse: collapse; margin: 16px 0; }
 article.post th, article.post td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
 article.post hr { border: 0; border-top: 1px solid var(--line); margin: 24px 0; }
+.thread-list { display: grid; gap: 12px; margin-top: 12px; }
+.thread-item { padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); }
+.thread-item.reply { margin-left: 18px; background: var(--side); }
+.thread-item p { margin: 6px 0 0; white-space: normal; }
 
 .site-footer {
   margin-top: auto;
