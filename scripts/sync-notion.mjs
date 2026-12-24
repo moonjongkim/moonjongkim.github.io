@@ -38,8 +38,8 @@ function richHtml(rich = []) {
     .join("");
 }
 
-async function notion(pathname, options = {}) {
-  const response = await fetch(`https://api.notion.com/v1${pathname}`, {
+async function notionResponse(pathname, options = {}) {
+  return fetch(`https://api.notion.com/v1${pathname}`, {
     ...options,
     headers: {
       Authorization: `Bearer ${TOKEN}`,
@@ -48,6 +48,20 @@ async function notion(pathname, options = {}) {
       ...(options.headers || {}),
     },
   });
+}
+
+async function notion(pathname, options = {}) {
+  const response = await notionResponse(pathname, options);
+  if (!response.ok) {
+    const detail = await response.text();
+    throw new Error(`Notion API ${response.status}: ${detail}`);
+  }
+  return response.json();
+}
+
+async function notionOrNull(pathname, options = {}) {
+  const response = await notionResponse(pathname, options);
+  if (response.status === 404) return null;
   if (!response.ok) {
     const detail = await response.text();
     throw new Error(`Notion API ${response.status}: ${detail}`);
@@ -290,15 +304,31 @@ async function collectDatabasePages(databaseId, config) {
   });
 }
 
-async function collectChildPages(pageId) {
+async function collectChildPages(pageId, config) {
   const children = await listChildren(pageId);
   const pages = [];
   for (const child of children) {
     if (child.type === "child_page") {
       pages.push(await notion(`/pages/${child.id}`));
     }
+    if (child.type === "child_database") {
+      pages.push(...(await collectDatabasePages(child.id, config)));
+    }
   }
   return pages;
+}
+
+async function loadSourcePages(pageId, databaseId, config) {
+  const ids = [...new Set([databaseId, pageId].filter(Boolean))];
+  for (const id of ids) {
+    const database = await notionOrNull(`/databases/${id}`);
+    if (database) return collectDatabasePages(id, config);
+    const page = await notionOrNull(`/pages/${id}`);
+    if (page) return collectChildPages(id, config);
+  }
+  throw new Error(
+    "노션 통합 penbell이 이 페이지를 볼 수 없습니다. 노션에서 해당 페이지를 열고 연결 메뉴로 penbell 통합을 추가한 뒤 다시 실행하세요."
+  );
 }
 
 async function sync() {
@@ -311,9 +341,7 @@ async function sync() {
     return;
   }
 
-  const sourcePages = databaseId
-    ? await collectDatabasePages(databaseId, config)
-    : await collectChildPages(pageId);
+  const sourcePages = await loadSourcePages(pageId, databaseId, config);
 
   const postsDir = path.join(ROOT, "blog", "posts");
   await mkdir(postsDir, { recursive: true });

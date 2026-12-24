@@ -21,7 +21,7 @@ GitHub Pages로 운영하는 기술 블로그와 팀 POC 공간입니다.
 
 1. [Notion 통합](https://www.notion.so/my-integrations)에서 내부 통합을 만들고 토큰을 복사합니다.
 2. 노션에 블로그용 페이지를 만들고, 그 아래 하위 페이지로 글을 작성합니다. 또는 데이터베이스를 만들어도 됩니다.
-3. 해당 페이지/데이터베이스에서 `연결`로 방금 만든 통합을 추가합니다.
+3. 해당 페이지/데이터베이스에서 `연결`로 방금 만든 통합 `penbell`을 추가합니다.
 4. GitHub 저장소 `Settings → Secrets and variables → Actions`에 아래 값을 넣습니다.
    - `NOTION_TOKEN`: 통합 토큰
    - `NOTION_PAGE_ID`: 블로그 상위 페이지 ID
