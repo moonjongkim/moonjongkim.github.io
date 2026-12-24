@@ -2,14 +2,14 @@ window.TECH_NOTE_CATALOG = [
   {
     "id": "notion-4409dec1cfd5809b85a1ddbb402750e0",
     "type": "글",
-    "title": "ㅇㅇ",
-    "excerpt": "ㅇㅇㅇ",
+    "title": "세부 페이지",
+    "excerpt": "세부 페이지 테스트",
     "category": "노트",
     "keywords": [
       "노트",
       "노션"
     ],
-    "body": "ㅇㅇㅇ",
+    "body": "세부 페이지 테스트",
     "href": "blog/posts/notion-4409dec1cfd5809b85a1ddbb402750e0.html",
     "date": "2026-12-24"
   },
