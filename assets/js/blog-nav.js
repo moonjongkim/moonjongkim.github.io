@@ -4,6 +4,7 @@
   const searchInput = document.getElementById("blog-search");
   const treeBox = document.getElementById("page-tree");
   const listBox = document.getElementById("blog-list");
+  const homeBox = document.getElementById("home-list");
   const currentPath = location.pathname.replace(/\\/g, "/");
 
   const pages = [
@@ -146,11 +147,30 @@
       : `<p class="muted">일치하는 글이나 POC가 없습니다.</p>`;
   }
 
+  function renderHome() {
+    if (!homeBox) return;
+    homeBox.innerHTML = catalog
+      .slice(0, 4)
+      .map(
+        (item) => `
+          <article class="card">
+            <span class="badge ${item.type === "글" ? "test" : ""}">${item.type}</span>
+            <div class="meta">${item.date} · ${item.category}</div>
+            <h2><a href="${resolve(item.href)}">${item.title}</a></h2>
+            <p>${item.excerpt}</p>
+            <a class="btn ${item.type === "POC" ? "secondary" : ""}" href="${resolve(item.href)}">${item.type === "POC" ? "POC 열기" : "글 읽기"}</a>
+          </article>
+        `
+      )
+      .join("");
+  }
+
   function applySearch(query) {
     renderTree(query);
     renderList(query);
   }
 
+  renderHome();
   applySearch(searchInput ? searchInput.value : "");
 
   if (searchInput) {
