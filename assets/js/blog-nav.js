@@ -1,7 +1,6 @@
 (function () {
   const root = document.body.getAttribute("data-root") || "./";
   const catalog = window.TECH_NOTE_CATALOG || [];
-  const assignments = window.TECH_NOTE_ASSIGNMENTS || [];
   const searchInput = document.getElementById("blog-search");
   const treeBox = document.getElementById("page-tree");
   const listBox = document.getElementById("blog-list");
@@ -12,7 +11,6 @@
     { title: "홈", href: "index.html", text: "홈 기술 기록과 프로토타입" },
     { title: "전체 글", href: "blog/index.html", text: "블로그 전체 글 목록" },
     { title: "POC 목록", href: "poc/index.html", text: "POC 목록 프로토타입" },
-    { title: "과제 논의", href: "assignments/index.html", text: "Mattermost 과제별 논의 정리" },
   ];
 
   function resolve(href) {
@@ -74,15 +72,11 @@
     const q = (query || "").trim();
     const posts = grouped("글", q);
     const pocs = catalog.filter((item) => item.type === "POC" && matchesItem(item, q));
-    const matchedAssignments = assignments.filter((item) =>
-      matchesText([item.title, item.excerpt, item.body].join(" "), q)
-    );
     const showHome = matchesText(pages[0].title + " " + pages[0].text, q);
     const showBlogIndex = !q || matchesText(pages[1].title + " " + pages[1].text, q);
     const showPocIndex = !q || matchesText(pages[2].title + " " + pages[2].text, q);
-    const showAssignmentIndex = !q || matchesText(pages[3].title + " " + pages[3].text, q);
     const hasPosts = Object.keys(posts).length > 0;
-    const hasAny = showHome || showBlogIndex || showPocIndex || showAssignmentIndex || hasPosts || pocs.length > 0 || matchedAssignments.length > 0;
+    const hasAny = showHome || showBlogIndex || showPocIndex || hasPosts || pocs.length > 0;
 
     if (!hasAny) {
       treeBox.innerHTML = `<p class="muted search-empty">일치하는 페이지가 없습니다.</p>`;
@@ -110,17 +104,6 @@
                   `
                 )
                 .join("")}
-            </div>`
-          : ""
-      }
-      ${
-        showAssignmentIndex || matchedAssignments.length
-          ? `<div class="tree-section">
-              <div class="tree-label">과제</div>
-              ${showAssignmentIndex ? pageLink("assignments/index.html", "과제 논의", "tree-top") : ""}
-              <ul class="tree-plain">
-                ${matchedAssignments.map((item) => `<li>${pageLink(item.href, item.title)}</li>`).join("")}
-              </ul>
             </div>`
           : ""
       }
